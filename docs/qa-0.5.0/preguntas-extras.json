@@ -1,0 +1,18 @@
+{
+  "passed": 35,
+  "activities": 5,
+  "tiersPerActivity": 6,
+  "levelsCompleted": 30,
+  "covers": [
+    "all five quiz variants at all six levels",
+    "answers derived from rendered images numbers and patterns",
+    "correct answer locks choices",
+    "double answers and double next do not duplicate reward",
+    "wrong and correct events in one render retain errors",
+    "1 2 3 4 errors yield 2 1 0 0 stars",
+    "zero-star replay preserves record and grants zero Bytes",
+    "successful replay grants standard 4 Bytes"
+  ],
+  "realBrowser": false,
+  "codeCorrectionsRequired": false
+}

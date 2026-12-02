@@ -1,0 +1,17 @@
+{
+  "passed": 11,
+  "flows": [
+    "main search SVG results opens correct fact sheet",
+    "dictionary back preserves initial query",
+    "Buscar tab preserves query after dictionary",
+    "empty search offers full dictionary",
+    "three tabs usable",
+    "fact sheet download creates one profile TXT with noBytes",
+    "TXT listed in upload and Downloads",
+    "save/load retains file",
+    "fact-sheet folder link opens Downloads",
+    "existing Browser switches tabs and resets dictionary on nonce",
+    "Internet link opens browser animals"
+  ],
+  "realBrowser": false
+}

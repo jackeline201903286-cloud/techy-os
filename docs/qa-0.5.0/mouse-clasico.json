@@ -1,0 +1,289 @@
+{
+  "completedRuns": 46,
+  "regularLevels": 42,
+  "compactRuns": 4,
+  "runs": [
+    {
+      "name": "Ballons",
+      "tier": 1,
+      "stars": 3
+    },
+    {
+      "name": "Ballons",
+      "tier": 2,
+      "stars": 3
+    },
+    {
+      "name": "Ballons",
+      "tier": 3,
+      "stars": 3
+    },
+    {
+      "name": "Ballons",
+      "tier": 4,
+      "stars": 3
+    },
+    {
+      "name": "Ballons",
+      "tier": 5,
+      "stars": 3
+    },
+    {
+      "name": "Ballons",
+      "tier": 6,
+      "stars": 3
+    },
+    {
+      "name": "Geschenke",
+      "tier": 1,
+      "stars": 3
+    },
+    {
+      "name": "Geschenke",
+      "tier": 2,
+      "stars": 3
+    },
+    {
+      "name": "Geschenke",
+      "tier": 3,
+      "stars": 3
+    },
+    {
+      "name": "Geschenke",
+      "tier": 4,
+      "stars": 3
+    },
+    {
+      "name": "Geschenke",
+      "tier": 5,
+      "stars": 3
+    },
+    {
+      "name": "Geschenke",
+      "tier": 6,
+      "stars": 3
+    },
+    {
+      "name": "Fuettern",
+      "tier": 1,
+      "stars": 3
+    },
+    {
+      "name": "Fuettern",
+      "tier": 2,
+      "stars": 3
+    },
+    {
+      "name": "Fuettern",
+      "tier": 3,
+      "stars": 3
+    },
+    {
+      "name": "Fuettern",
+      "tier": 4,
+      "stars": 3
+    },
+    {
+      "name": "Fuettern",
+      "tier": 5,
+      "stars": 3
+    },
+    {
+      "name": "Fuettern",
+      "tier": 6,
+      "stars": 3
+    },
+    {
+      "name": "Tauchgang",
+      "tier": 1,
+      "stars": 3
+    },
+    {
+      "name": "Tauchgang",
+      "tier": 2,
+      "stars": 3
+    },
+    {
+      "name": "Tauchgang",
+      "tier": 3,
+      "stars": 3
+    },
+    {
+      "name": "Tauchgang",
+      "tier": 4,
+      "stars": 3
+    },
+    {
+      "name": "Tauchgang",
+      "tier": 5,
+      "stars": 3
+    },
+    {
+      "name": "Tauchgang",
+      "tier": 6,
+      "stars": 3
+    },
+    {
+      "name": "Bienenweg",
+      "tier": 1,
+      "stars": 3
+    },
+    {
+      "name": "Bienenweg",
+      "tier": 2,
+      "stars": 3
+    },
+    {
+      "name": "Bienenweg",
+      "tier": 3,
+      "stars": 3
+    },
+    {
+      "name": "Bienenweg",
+      "tier": 4,
+      "stars": 3
+    },
+    {
+      "name": "Bienenweg",
+      "tier": 5,
+      "stars": 3
+    },
+    {
+      "name": "Bienenweg",
+      "tier": 6,
+      "stars": 3
+    },
+    {
+      "name": "Farbenzauber",
+      "tier": 1,
+      "stars": 3
+    },
+    {
+      "name": "Farbenzauber",
+      "tier": 2,
+      "stars": 3
+    },
+    {
+      "name": "Farbenzauber",
+      "tier": 3,
+      "stars": 3
+    },
+    {
+      "name": "Farbenzauber",
+      "tier": 4,
+      "stars": 3
+    },
+    {
+      "name": "Farbenzauber",
+      "tier": 5,
+      "stars": 3
+    },
+    {
+      "name": "Farbenzauber",
+      "tier": 6,
+      "stars": 3
+    },
+    {
+      "name": "FensterProfi",
+      "tier": 1,
+      "stars": 3
+    },
+    {
+      "name": "FensterProfi",
+      "tier": 2,
+      "stars": 3
+    },
+    {
+      "name": "FensterProfi",
+      "tier": 3,
+      "stars": 3
+    },
+    {
+      "name": "FensterProfi",
+      "tier": 4,
+      "stars": 3
+    },
+    {
+      "name": "FensterProfi",
+      "tier": 5,
+      "stars": 3
+    },
+    {
+      "name": "FensterProfi",
+      "tier": 6,
+      "stars": 3
+    },
+    {
+      "name": "Fuettern",
+      "tier": 5,
+      "width": 640,
+      "height": 360,
+      "stars": 3
+    },
+    {
+      "name": "Bienenweg",
+      "tier": 5,
+      "width": 640,
+      "height": 360,
+      "stars": 3
+    },
+    {
+      "name": "Farbenzauber",
+      "tier": 5,
+      "width": 640,
+      "height": 360,
+      "stars": 3
+    },
+    {
+      "name": "FensterProfi",
+      "tier": 5,
+      "width": 640,
+      "height": 360,
+      "stars": 3
+    }
+  ],
+  "regressions": [
+    {
+      "label": "Globos: una misma figura no cuenta dos veces antes del render",
+      "ok": true
+    },
+    {
+      "label": "Regalos: salir cancela el aviso de un clic incompleto",
+      "ok": true
+    },
+    {
+      "label": "Comida: soltar en el destino usa la posición final del puntero",
+      "ok": true
+    },
+    {
+      "label": "Comida: cancelar el arrastre no consume ni penaliza",
+      "ok": true
+    },
+    {
+      "label": "Buceo: error real cuenta una vez y permite continuar",
+      "ok": true
+    },
+    {
+      "label": "Colorear: terminar congela estrellas durante la celebración",
+      "ok": true
+    },
+    {
+      "label": "Abeja: llegar y salir en el mismo turno conserva el éxito",
+      "ok": true
+    },
+    {
+      "label": "Ventanas: un doble clic final no duplica el resultado",
+      "ok": true
+    },
+    {
+      "label": "Ventanas: restaurar el tamaño durante el nivel mantiene el objetivo alcanzable",
+      "ok": true
+    },
+    {
+      "label": "Ventanas: el destino de mover cabe en un área compacta",
+      "ok": true
+    }
+  ],
+  "pass": true,
+  "scope": "React real/HappyDOM; geometric model, CSS animation endings and clock simulated; no browser layout or real pointer fidelity verified"
+}

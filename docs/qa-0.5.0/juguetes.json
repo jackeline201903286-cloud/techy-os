@@ -1,0 +1,115 @@
+{
+  "levels": [
+    {
+      "game": "puzzle",
+      "tier": 1,
+      "pieces": 4,
+      "errors": 1
+    },
+    {
+      "game": "puzzle",
+      "tier": 2,
+      "pieces": 6,
+      "errors": 1
+    },
+    {
+      "game": "puzzle",
+      "tier": 3,
+      "pieces": 9,
+      "errors": 1
+    },
+    {
+      "game": "puzzle",
+      "tier": 4,
+      "pieces": 12,
+      "errors": 1
+    },
+    {
+      "game": "puzzle",
+      "tier": 5,
+      "pieces": 16,
+      "errors": 1
+    },
+    {
+      "game": "puzzle",
+      "tier": 6,
+      "pieces": 20,
+      "errors": 1
+    },
+    {
+      "game": "face",
+      "tier": 1,
+      "pieces": 3,
+      "errors": 2
+    },
+    {
+      "game": "face",
+      "tier": 2,
+      "pieces": 3,
+      "errors": 2
+    },
+    {
+      "game": "face",
+      "tier": 3,
+      "pieces": 4,
+      "errors": 2
+    },
+    {
+      "game": "face",
+      "tier": 4,
+      "pieces": 5,
+      "errors": 2
+    },
+    {
+      "game": "face",
+      "tier": 5,
+      "pieces": 6,
+      "errors": 2
+    },
+    {
+      "game": "face",
+      "tier": 6,
+      "pieces": 6,
+      "errors": 2
+    },
+    {
+      "game": "vending",
+      "tier": 1,
+      "orders": 3,
+      "errors": 2
+    },
+    {
+      "game": "vending",
+      "tier": 2,
+      "orders": 4,
+      "errors": 2
+    },
+    {
+      "game": "vending",
+      "tier": 3,
+      "orders": 4,
+      "errors": 2
+    },
+    {
+      "game": "vending",
+      "tier": 4,
+      "orders": 4,
+      "errors": 2
+    },
+    {
+      "game": "vending",
+      "tier": 5,
+      "orders": 5,
+      "errors": 2
+    },
+    {
+      "game": "vending",
+      "tier": 6,
+      "orders": 6,
+      "errors": 3
+    }
+  ],
+  "dragOperations": 116,
+  "clickPlacements": 45,
+  "profileUpdates": 0
+}

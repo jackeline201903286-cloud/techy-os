@@ -1,0 +1,20 @@
+{
+  "levelsCompleted": 36,
+  "regressionsPassed": 5,
+  "readings": 12,
+  "tests": [
+    "all 36 variants finish",
+    "exactly once reward",
+    "six-level gating",
+    "native drag/drop and click alternative",
+    "malformed drag ignored",
+    "neutral clicks do not lose stars",
+    "each mistake costs one star",
+    "zero stars cannot advance and earn zero",
+    "retry recovers",
+    "records survive sanitization",
+    "replay awards four Bytes"
+  ],
+  "browserLayoutVerified": false,
+  "audioListeningVerified": false
+}

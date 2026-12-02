@@ -1,0 +1,18 @@
+{
+  "passed": 62,
+  "mathLevels": 36,
+  "programmingLevels": 24,
+  "programmingMaps": 72,
+  "covers": [
+    "all number sequences solved from rendered content",
+    "visual amounts and comparisons",
+    "single double triple sorting",
+    "real block editor for all maps",
+    "repeat body editing",
+    "animation runner with deterministic virtual clock",
+    "one finish callback",
+    "wrong answer accounting",
+    "stop and unmount cancel runner"
+  ],
+  "realBrowser": false
+}

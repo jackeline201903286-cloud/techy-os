@@ -1,0 +1,22 @@
+{
+  "checksPassed": 14,
+  "fichasOpened": 19,
+  "downloadsVerified": 19,
+  "searchAndAliases": true,
+  "filtersGroups": 8,
+  "filtersDiets": 4,
+  "emptyState": true,
+  "scrollResetAndReturn": true,
+  "focusReturn": true,
+  "strictModeDoubleClickNoDuplicate": true,
+  "persistence": true,
+  "trashRestoreNoDuplicate": true,
+  "userMovedFileRespected": true,
+  "permanentlyDeletedRedownload": true,
+  "kioskNoExternalLinks": true,
+  "noBytesForDictionary": true,
+  "manualSpanishSpeechPath": true,
+  "actualAudioListeningVerified": false,
+  "browserLayoutVerified": false,
+  "svgFiles": 19
+}

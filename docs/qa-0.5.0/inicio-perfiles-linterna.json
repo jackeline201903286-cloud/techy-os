@@ -1,0 +1,23 @@
+{
+  "passed": 16,
+  "checks": [
+    "Linterna 1: luna, todos los objetivos, cambio de tamaño y fin único",
+    "Linterna 2: luna, todos los objetivos, cambio de tamaño y fin único",
+    "Linterna 3: luna, todos los objetivos, cambio de tamaño y fin único",
+    "Linterna 4: luna, todos los objetivos, cambio de tamaño y fin único",
+    "Linterna 5: luna, todos los objetivos, cambio de tamaño y fin único",
+    "Linterna 6: luna, todos los objetivos, cambio de tamaño y fin único",
+    "Primer inicio: seis acciones de ventana y lección de mouse automática",
+    "Organizar iconos desde el inicio sin abrir una app",
+    "Subir y carpetas respetan el desbloqueo central",
+    "Acceso Subir abre la pestaña correcta incluso con navegador abierto",
+    "Descargas abre la carpeta virtual",
+    "Cero estrellas no abre funciones ni niveles y no entrega Bytes",
+    "Orden, acceso y progreso sobreviven a guardar y recargar",
+    "Inicio conserva siete carpetas y accesos de computación",
+    "Perfil nuevo: usuario, clave repetida, ensayo obligatorio y hash persistido",
+    "Ingreso exige usuario correcto y contraseña con mayúsculas correctas"
+  ],
+  "visualBrowserVerified": false,
+  "geometry": "rectángulos simulados para verificar detección y reflujo; no prueba de píxeles"
+}

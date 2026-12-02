@@ -1,0 +1,22 @@
+{
+  "passed": 111,
+  "covers": [
+    "six tiers of each mouse mode",
+    "atomic repeated click and drop",
+    "wrong event before correct in same render",
+    "hold blur and pointer cancellation",
+    "hold ignores unrelated pointer release",
+    "hold keyboard alternative",
+    "small scroll increments accumulate",
+    "six sort set sizes and accessible click fallback",
+    "all picture puzzle tiers",
+    "memory completion and error count",
+    "all 24 page drag tiers via keyboard",
+    "all advanced page drag rounds using pointer capture",
+    "drag cancel and blur restore position",
+    "all 24 observation tiers",
+    "duplicate found regions and finish ignored",
+    "live stars 3 minus errors"
+  ],
+  "realBrowser": false
+}

@@ -1,0 +1,21 @@
+{
+  "version": "0.5.0",
+  "unitTests": 324,
+  "testFiles": 42,
+  "passed": true,
+  "typecheck": "passed",
+  "productionBuild": "passed",
+  "buildModules": 253,
+  "lint": "passed_without_code_warnings",
+  "realBrowserLayoutVerified": false,
+  "realAudioListeningVerified": false,
+  "extractedZipProductionBuild": "passed",
+  "zipCRC": "passed",
+  "cumulativeOverlaysMatchFull": [
+    "0.2.3",
+    "0.2.4",
+    "0.3.0",
+    "0.4.0"
+  ],
+  "originalLicenseUnchanged": true
+}

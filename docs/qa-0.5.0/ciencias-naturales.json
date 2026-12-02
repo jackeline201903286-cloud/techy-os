@@ -1,0 +1,21 @@
+{
+  "passed": 40,
+  "levels": 30,
+  "covers": [
+    "all 30 levels completable",
+    "native drag category response",
+    "one award per completion",
+    "six distinct variants per activity",
+    "each error removes one star",
+    "zero stars gives zero Bytes and no new unlock",
+    "best record retained",
+    "repeat reward 4 Bytes",
+    "garden persistence and sanitization",
+    "moisture and sunlight growth conditions",
+    "four independent pots",
+    "safe replant confirmation",
+    "latest profile update preserves Bytes"
+  ],
+  "realBrowser": false,
+  "audioListening": false
+}

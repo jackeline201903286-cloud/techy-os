@@ -1,0 +1,30 @@
+{
+  "passed": 28,
+  "newLevelsCompleted": 15,
+  "taskCount": 60,
+  "choiceTasks": 48,
+  "orderedTasks": 12,
+  "errorTrials": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "integration": [
+    "completedTier3 opens4 but not5",
+    "successful4 opens5",
+    "all5 chapter intros display6 accessible tiers with allOpen",
+    "level6 accessible inall5 chapters and awards correctly",
+    "zero stars noBytes noadvance bestpreserved"
+  ],
+  "coverage": [
+    "double answer and double next complete once",
+    "HTMLdrag and button order alternatives",
+    "foreign drag ignored",
+    "wrong slot counted once",
+    "duplicate card ignored",
+    "propsreset",
+    "same-tick errorcount retained"
+  ],
+  "realBrowser": false
+}

@@ -1,0 +1,12 @@
+{
+  "languageRuns": 60,
+  "practiceRuns": 30,
+  "classicRuns": 42,
+  "regressions": 2,
+  "allFinishedWithZeroErrors": true,
+  "unicodeComposition": true,
+  "tabNavigation": true,
+  "repeatRewardAlreadyVerified": true,
+  "virtualClockUsed": true,
+  "browserLayoutVerified": false
+}

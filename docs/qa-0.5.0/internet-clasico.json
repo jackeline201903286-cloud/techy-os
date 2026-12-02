@@ -1,0 +1,163 @@
+{
+  "passed": 30,
+  "activities": 15,
+  "checks": [
+    {
+      "activity": "Netz/1/perfecto",
+      "errors": 0,
+      "finishCalls": 1
+    },
+    {
+      "activity": "Netz/1/errores",
+      "errors": 2,
+      "finishCalls": 1
+    },
+    {
+      "activity": "Netz/2/perfecto",
+      "errors": 0,
+      "finishCalls": 1
+    },
+    {
+      "activity": "Netz/2/errores",
+      "errors": 2,
+      "finishCalls": 1
+    },
+    {
+      "activity": "Netz/3/perfecto",
+      "errors": 0,
+      "finishCalls": 1
+    },
+    {
+      "activity": "Netz/3/errores",
+      "errors": 2,
+      "finishCalls": 1
+    },
+    {
+      "activity": "BilderPost/1/perfecto",
+      "errors": 0,
+      "finishCalls": 1
+    },
+    {
+      "activity": "BilderPost/1/errores",
+      "errors": 0,
+      "finishCalls": 1
+    },
+    {
+      "activity": "BilderPost/2/perfecto",
+      "errors": 0,
+      "finishCalls": 1
+    },
+    {
+      "activity": "BilderPost/2/errores",
+      "errors": 2,
+      "finishCalls": 1
+    },
+    {
+      "activity": "BilderPost/3/perfecto",
+      "errors": 0,
+      "finishCalls": 1
+    },
+    {
+      "activity": "BilderPost/3/errores",
+      "errors": 2,
+      "finishCalls": 1
+    },
+    {
+      "activity": "Meer/1/perfecto",
+      "errors": 0,
+      "finishCalls": 1
+    },
+    {
+      "activity": "Meer/1/errores",
+      "errors": 2,
+      "finishCalls": 1
+    },
+    {
+      "activity": "Meer/2/perfecto",
+      "errors": 0,
+      "finishCalls": 1
+    },
+    {
+      "activity": "Meer/2/errores",
+      "errors": 2,
+      "finishCalls": 1
+    },
+    {
+      "activity": "Meer/3/perfecto",
+      "errors": 0,
+      "finishCalls": 1
+    },
+    {
+      "activity": "Meer/3/errores",
+      "errors": 2,
+      "finishCalls": 1
+    },
+    {
+      "activity": "Telefonbuch/1/perfecto",
+      "errors": 0,
+      "finishCalls": 1
+    },
+    {
+      "activity": "Telefonbuch/1/errores",
+      "errors": 2,
+      "finishCalls": 1
+    },
+    {
+      "activity": "Telefonbuch/2/perfecto",
+      "errors": 0,
+      "finishCalls": 1
+    },
+    {
+      "activity": "Telefonbuch/2/errores",
+      "errors": 2,
+      "finishCalls": 1
+    },
+    {
+      "activity": "Telefonbuch/3/perfecto",
+      "errors": 0,
+      "finishCalls": 1
+    },
+    {
+      "activity": "Telefonbuch/3/errores",
+      "errors": 2,
+      "finishCalls": 1
+    },
+    {
+      "activity": "Schloss/1/perfecto",
+      "errors": 0,
+      "finishCalls": 1
+    },
+    {
+      "activity": "Schloss/1/errores",
+      "errors": 2,
+      "finishCalls": 1
+    },
+    {
+      "activity": "Schloss/2/perfecto",
+      "errors": 0,
+      "finishCalls": 1
+    },
+    {
+      "activity": "Schloss/2/errores",
+      "errors": 2,
+      "finishCalls": 1
+    },
+    {
+      "activity": "Schloss/3/perfecto",
+      "errors": 0,
+      "finishCalls": 1
+    },
+    {
+      "activity": "Schloss/3/errores",
+      "errors": 2,
+      "finishCalls": 1
+    }
+  ],
+  "pointerDrags": 38,
+  "virtualTime": true,
+  "simulatedPing": true,
+  "neutralExplorationNoPenalty": true,
+  "duplicateCompletionGuard": true,
+  "browserVisualVerified": false,
+  "geometry": "SVG identity transform for PointerEvent handler QA; no browser layout assertion."
+}

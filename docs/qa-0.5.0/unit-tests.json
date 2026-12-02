@@ -1,0 +1,4621 @@
+{
+  "numTotalTestSuites": 117,
+  "numPassedTestSuites": 117,
+  "numFailedTestSuites": 0,
+  "numPendingTestSuites": 0,
+  "numTotalTests": 324,
+  "numPassedTests": 324,
+  "numFailedTests": 0,
+  "numPendingTests": 0,
+  "numTodoTests": 0,
+  "snapshot": {
+    "added": 0,
+    "failure": false,
+    "filesAdded": 0,
+    "filesRemoved": 0,
+    "filesRemovedList": [],
+    "filesUnmatched": 0,
+    "filesUpdated": 0,
+    "matched": 0,
+    "total": 0,
+    "unchecked": 0,
+    "uncheckedKeysByFile": [],
+    "unmatched": 0,
+    "updated": 0,
+    "didUpdate": false
+  },
+  "startTime": 1796202239604,
+  "success": true,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Bytes"
+          ],
+          "fullName": "Bytes zeigt Bytes, Kilobyte und Megabyte",
+          "status": "passed",
+          "title": "zeigt Bytes, Kilobyte und Megabyte",
+          "duration": 8.797234000000003,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Bytes"
+          ],
+          "fullName": "Bytes rundet nie auf",
+          "status": "passed",
+          "title": "rundet nie auf",
+          "duration": 0.3663630000000353,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Profil"
+          ],
+          "fullName": "Profil teilt Altersgruppen ein",
+          "status": "passed",
+          "title": "teilt Altersgruppen ein",
+          "duration": 0.20821399999999812,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Profil"
+          ],
+          "fullName": "Profil startet für Kleine mit einem einfachen Desktop",
+          "status": "passed",
+          "title": "startet für Kleine mit einem einfachen Desktop",
+          "duration": 1.091429000000005,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Profil"
+          ],
+          "fullName": "Profil nimmt den Tiernamen, wenn kein Name eingegeben wurde",
+          "status": "passed",
+          "title": "nimmt den Tiernamen, wenn kein Name eingegeben wurde",
+          "duration": 0.5389340000000402,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Profil"
+          ],
+          "fullName": "Profil belohnt jeden neuen Stern einmal",
+          "status": "passed",
+          "title": "belohnt jeden neuen Stern einmal",
+          "duration": 0.2561269999999922,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Profil"
+          ],
+          "fullName": "Profil speichert den besten Stern und zählt Bytes",
+          "status": "passed",
+          "title": "speichert den besten Stern und zählt Bytes",
+          "duration": 0.44548299999996743,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Profil"
+          ],
+          "fullName": "Profil meldet einen Aufstieg im Rang",
+          "status": "passed",
+          "title": "meldet einen Aufstieg im Rang",
+          "duration": 0.24085399999995616,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Profil"
+          ],
+          "fullName": "Profil ergänzt beim Ändern des Alters passende Funktionen, nimmt aber keine weg",
+          "status": "passed",
+          "title": "ergänzt beim Ändern des Alters passende Funktionen, nimmt aber keine weg",
+          "duration": 0.6386650000000031,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Profil"
+          ],
+          "fullName": "Profil schaltet alles frei, ohne Sterne zu verschenken – und wieder zurück",
+          "status": "passed",
+          "title": "schaltet alles frei, ohne Sterne zu verschenken – und wieder zurück",
+          "duration": 0.4500500000000329,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Profil"
+          ],
+          "fullName": "Profil lässt Erwachsene Kontostand und Rang einstellen",
+          "status": "passed",
+          "title": "lässt Erwachsene Kontostand und Rang einstellen",
+          "duration": 0.25945200000001023,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Profil"
+          ],
+          "fullName": "Profil findet das gemalte Hintergrundbild – solange es die Datei gibt",
+          "status": "passed",
+          "title": "findet das gemalte Hintergrundbild – solange es die Datei gibt",
+          "duration": 0.2071229999999673,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Profil"
+          ],
+          "fullName": "Profil kennt Ränge und den nächsten Rang",
+          "status": "passed",
+          "title": "kennt Ränge und den nächsten Rang",
+          "duration": 0.13242999999999938,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Doppelklick"
+          ],
+          "fullName": "Doppelklick erkennt zwei schnelle Klicks auf dasselbe Ziel",
+          "status": "passed",
+          "title": "erkennt zwei schnelle Klicks auf dasselbe Ziel",
+          "duration": 3.4132680000000164,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Doppelklick"
+          ],
+          "fullName": "Doppelklick lehnt zu langsame, verschobene oder andere Ziele ab",
+          "status": "passed",
+          "title": "lehnt zu langsame, verschobene oder andere Ziele ab",
+          "duration": 0.11454300000002604,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Geometrie"
+          ],
+          "fullName": "Geometrie verteilt Punkte gleichmäßig auf einer Linie",
+          "status": "passed",
+          "title": "verteilt Punkte gleichmäßig auf einer Linie",
+          "duration": 0.3115410000000338,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Geometrie"
+          ],
+          "fullName": "Geometrie läuft gleichmäßig um Ecken",
+          "status": "passed",
+          "title": "läuft gleichmäßig um Ecken",
+          "duration": 0.22934699999996155,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Geometrie"
+          ],
+          "fullName": "Geometrie geht durch alle Stützpunkte",
+          "status": "passed",
+          "title": "geht durch alle Stützpunkte",
+          "duration": 0.32834600000001046,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Geometrie"
+          ],
+          "fullName": "Geometrie sucht den nächsten Punkt nur im erlaubten Bereich",
+          "status": "passed",
+          "title": "sucht den nächsten Punkt nur im erlaubten Bereich",
+          "duration": 0.14147400000001653,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Verteilen"
+          ],
+          "fullName": "Verteilen hält Abstand und bleibt in der Fläche",
+          "status": "passed",
+          "title": "hält Abstand und bleibt in der Fläche",
+          "duration": 0.7003579999999943,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Verteilen"
+          ],
+          "fullName": "Verteilen meidet gesperrte Bereiche",
+          "status": "passed",
+          "title": "meidet gesperrte Bereiche",
+          "duration": 0.33202199999999493,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Zufall"
+          ],
+          "fullName": "Zufall ist mit Startwert reproduzierbar und mischt vollständig",
+          "status": "passed",
+          "title": "ist mit Startwert reproduzierbar und mischt vollständig",
+          "duration": 0.2048199999999838,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202241363,
+      "endTime": 1796202241383.332,
+      "status": "passed",
+      "message": "",
+      "name": "src/core/core.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "0.3 creative projects and older profiles"
+          ],
+          "fullName": "0.3 creative projects and older profiles preserves every creative draft and both pets in a backup round trip",
+          "status": "passed",
+          "title": "preserves every creative draft and both pets in a backup round trip",
+          "duration": 6.158986999999996,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "0.3 creative projects and older profiles"
+          ],
+          "fullName": "0.3 creative projects and older profiles does not require new fields or unlock window controls on old profiles",
+          "status": "passed",
+          "title": "does not require new fields or unlock window controls on old profiles",
+          "duration": 0.9346819999999809,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "0.3 creative projects and older profiles"
+          ],
+          "fullName": "0.3 creative projects and older profiles repairs damaged new fields without losing earlier progress or purchases",
+          "status": "passed",
+          "title": "repairs damaged new fields without losing earlier progress or purchases",
+          "duration": 0.9990099999999984,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202241323,
+      "endTime": 1796202241330.999,
+      "status": "passed",
+      "message": "",
+      "name": "src/core/creative-storage.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Bilder"
+          ],
+          "fullName": "Bilder hat zu jedem Namen eine Datei",
+          "status": "passed",
+          "title": "hat zu jedem Namen eine Datei",
+          "duration": 1.7957340000000102,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Bilder"
+          ],
+          "fullName": "Bilder listet jede Datei auch als Namen",
+          "status": "passed",
+          "title": "listet jede Datei auch als Namen",
+          "duration": 0.3140950000000089,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202241401,
+      "endTime": 1796202241406.3142,
+      "status": "passed",
+      "message": "",
+      "name": "src/core/emoji.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Dateisystem"
+          ],
+          "fullName": "Dateisystem startet mit Übungsdateien in den richtigen Ordnern",
+          "status": "passed",
+          "title": "startet mit Übungsdateien in den richtigen Ordnern",
+          "duration": 21.403632000000016,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Dateisystem"
+          ],
+          "fullName": "Dateisystem legt Ordner mit freien Namen an",
+          "status": "passed",
+          "title": "legt Ordner mit freien Namen an",
+          "duration": 0.621419000000003,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Dateisystem"
+          ],
+          "fullName": "Dateisystem prüft Namen wie ein echter Computer",
+          "status": "passed",
+          "title": "prüft Namen wie ein echter Computer",
+          "duration": 3.836365999999998,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Dateisystem"
+          ],
+          "fullName": "Dateisystem erlaubt gleiche Namen für verschiedene Dateiarten",
+          "status": "passed",
+          "title": "erlaubt gleiche Namen für verschiedene Dateiarten",
+          "duration": 0.17893000000003667,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Dateisystem"
+          ],
+          "fullName": "Dateisystem verschiebt, aber nie einen Ordner in sich selbst",
+          "status": "passed",
+          "title": "verschiebt, aber nie einen Ordner in sich selbst",
+          "duration": 0.4772720000000277,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Dateisystem"
+          ],
+          "fullName": "Dateisystem benennt beim Verschieben um, wenn der Name schon da ist",
+          "status": "passed",
+          "title": "benennt beim Verschieben um, wenn der Name schon da ist",
+          "duration": 0.3140149999999835,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Dateisystem"
+          ],
+          "fullName": "Dateisystem kopiert Ordner samt Inhalt",
+          "status": "passed",
+          "title": "kopiert Ordner samt Inhalt",
+          "duration": 0.38783599999999296,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Dateisystem"
+          ],
+          "fullName": "Dateisystem wirft in den Papierkorb und holt zurück",
+          "status": "passed",
+          "title": "wirft in den Papierkorb und holt zurück",
+          "duration": 0.3611349999999902,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Dateisystem"
+          ],
+          "fullName": "Dateisystem holt nach „Mein Computer\", wenn der alte Ordner fehlt",
+          "status": "passed",
+          "title": "holt nach „Mein Computer\", wenn der alte Ordner fehlt",
+          "duration": 0.3452819999999974,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Dateisystem"
+          ],
+          "fullName": "Dateisystem löscht endgültig samt Inhalt und leert den Papierkorb",
+          "status": "passed",
+          "title": "löscht endgültig samt Inhalt und leert den Papierkorb",
+          "duration": 0.4112709999999993,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Dateisystem"
+          ],
+          "fullName": "Dateisystem zeigt Endungen nur, wenn man sie einschaltet",
+          "status": "passed",
+          "title": "zeigt Endungen nur, wenn man sie einschaltet",
+          "duration": 0.15932100000003402,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Aufgaben in der Dateien-App"
+          ],
+          "fullName": "Aufgaben in der Dateien-App ist am Anfang keine erfüllt",
+          "status": "passed",
+          "title": "ist am Anfang keine erfüllt",
+          "duration": 0.22219499999999925,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Aufgaben in der Dateien-App"
+          ],
+          "fullName": "Aufgaben in der Dateien-App erkennt Aufräumen, neuen Ordner und Verschieben",
+          "status": "passed",
+          "title": "erkennt Aufräumen, neuen Ordner und Verschieben",
+          "duration": 0.21724799999998368,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Aufgaben in der Dateien-App"
+          ],
+          "fullName": "Aufgaben in der Dateien-App zählt Öffnen und Zurückholen als Ereignisse",
+          "status": "passed",
+          "title": "zählt Öffnen und Zurückholen als Ereignisse",
+          "duration": 0.2074230000000057,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "App-Laden"
+          ],
+          "fullName": "App-Laden zieht Bytes ab und legt die Datei in die Downloads",
+          "status": "passed",
+          "title": "zieht Bytes ab und legt die Datei in die Downloads",
+          "duration": 0.7103040000000078,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "App-Laden"
+          ],
+          "fullName": "App-Laden lädt Gekauftes kostenlos noch einmal",
+          "status": "passed",
+          "title": "lädt Gekauftes kostenlos noch einmal",
+          "duration": 0.6086099999999988,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "App-Laden"
+          ],
+          "fullName": "App-Laden sagt, wie viele Bytes fehlen",
+          "status": "passed",
+          "title": "sagt, wie viele Bytes fehlen",
+          "duration": 0.1354949999999917,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "App-Laden"
+          ],
+          "fullName": "App-Laden hat nur sinnvolle Preise",
+          "status": "passed",
+          "title": "hat nur sinnvolle Preise",
+          "duration": 1.306284000000005,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Geheimcode"
+          ],
+          "fullName": "Geheimcode prüft den Code, ohne ihn im Klartext zu speichern",
+          "status": "passed",
+          "title": "prüft den Code, ohne ihn im Klartext zu speichern",
+          "duration": 0.7618209999999976,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Geheimcode"
+          ],
+          "fullName": "Geheimcode kennt gültige Codes",
+          "status": "passed",
+          "title": "kennt gültige Codes",
+          "duration": 0.30201600000003737,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Lieder"
+          ],
+          "fullName": "Lieder rechnet Töne richtig um",
+          "status": "passed",
+          "title": "rechnet Töne richtig um",
+          "duration": 0.3128529999999614,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Lieder"
+          ],
+          "fullName": "Lieder sind alle spielbar und nicht zu lang",
+          "status": "passed",
+          "title": "sind alle spielbar und nicht zu lang",
+          "duration": 2.5085109999999986,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Spielstand mit Dateien"
+          ],
+          "fullName": "Spielstand mit Dateien gibt alten Spielständen ohne Dateien den Startinhalt",
+          "status": "passed",
+          "title": "gibt alten Spielständen ohne Dateien den Startinhalt",
+          "duration": 2.1760379999999486,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Spielstand mit Dateien"
+          ],
+          "fullName": "Spielstand mit Dateien repariert kaputte Dateisysteme",
+          "status": "passed",
+          "title": "repariert kaputte Dateisysteme",
+          "duration": 0.5901719999999955,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Spielstand mit Dateien"
+          ],
+          "fullName": "Spielstand mit Dateien behält nur bekannte Käufe und gültige Sticker",
+          "status": "passed",
+          "title": "behält nur bekannte Käufe und gültige Sticker",
+          "duration": 0.4937959999999748,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202240500,
+      "endTime": 1796202240539.59,
+      "status": "passed",
+      "message": "",
+      "name": "src/core/files.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Despensa comprada con Bytes"
+          ],
+          "fullName": "Despensa comprada con Bytes comienza sin raciones gratis y una compra añade solo una ración",
+          "status": "passed",
+          "title": "comienza sin raciones gratis y una compra añade solo una ración",
+          "duration": 4.474982000000011,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Despensa comprada con Bytes"
+          ],
+          "fullName": "Despensa comprada con Bytes cobra cada recompra y nunca permite saldo negativo al ejecutar compras seguidas",
+          "status": "passed",
+          "title": "cobra cada recompra y nunca permite saldo negativo al ejecutar compras seguidas",
+          "duration": 0.46657499999997754,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Despensa comprada con Bytes"
+          ],
+          "fullName": "Despensa comprada con Bytes respeta la capacidad de la despensa y no cobra cuando está llena",
+          "status": "passed",
+          "title": "respeta la capacidad de la despensa y no cobra cuando está llena",
+          "duration": 0.36708400000003394,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Despensa comprada con Bytes"
+          ],
+          "fullName": "Despensa comprada con Bytes consume una ración y aumenta solo las necesidades de la mascota elegida",
+          "status": "passed",
+          "title": "consume una ración y aumenta solo las necesidades de la mascota elegida",
+          "duration": 0.926099000000022,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Despensa comprada con Bytes"
+          ],
+          "fullName": "Despensa comprada con Bytes no consume comida si está satisfecho y limita las barras a100",
+          "status": "passed",
+          "title": "no consume comida si está satisfecho y limita las barras a100",
+          "duration": 0.3662329999999656,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Despensa comprada con Bytes"
+          ],
+          "fullName": "Despensa comprada con Bytes depura cantidades y claves inválidas al importar",
+          "status": "passed",
+          "title": "depura cantidades y claves inválidas al importar",
+          "duration": 0.29636799999997265,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Despensa comprada con Bytes"
+          ],
+          "fullName": "Despensa comprada con Bytes guarda, exporta e importa raciones restantes sin alterar el saldo ni el inventario",
+          "status": "passed",
+          "title": "guarda, exporta e importa raciones restantes sin alterar el saldo ni el inventario",
+          "duration": 3.362811000000022,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Colores permanentes del rincón"
+          ],
+          "fullName": "Colores permanentes del rincón permite el color base, exige comprar los demás y solo cobra una vez",
+          "status": "passed",
+          "title": "permite el color base, exige comprar los demás y solo cobra una vez",
+          "duration": 1.5137569999999982,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Colores permanentes del rincón"
+          ],
+          "fullName": "Colores permanentes del rincón migra solo el color que ya usaba un perfil antiguo y conserva compras anteriores",
+          "status": "passed",
+          "title": "migra solo el color que ya usaba un perfil antiguo y conserva compras anteriores",
+          "duration": 1.0912079999999946,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202241107,
+      "endTime": 1796202241120.0913,
+      "status": "passed",
+      "message": "",
+      "name": "src/core/food.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "0.2.4: progreso nuevo junto a perfiles anteriores"
+          ],
+          "fullName": "0.2.4: progreso nuevo junto a perfiles anteriores conserva compras, mascota, pizarrón y logros al guardar los nuevos retos",
+          "status": "passed",
+          "title": "conserva compras, mascota, pizarrón y logros al guardar los nuevos retos",
+          "duration": 5.143522999999988,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "0.2.4: progreso nuevo junto a perfiles anteriores"
+          ],
+          "fullName": "0.2.4: progreso nuevo junto a perfiles anteriores repetir nunca quita las estrellas previas ni vuelve a pagar el primer premio",
+          "status": "passed",
+          "title": "repetir nunca quita las estrellas previas ni vuelve a pagar el primer premio",
+          "duration": 0.4539259999999956,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202241447,
+      "endTime": 1796202241452.4539,
+      "status": "passed",
+      "message": "",
+      "name": "src/core/learning024.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Seven folders and progressive access"
+          ],
+          "fullName": "Seven folders and progressive access starts new profiles of every supported age with computing and the mouse",
+          "status": "passed",
+          "title": "starts new profiles of every supported age with computing and the mouse",
+          "duration": 7.17113599999999,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Seven folders and progressive access"
+          ],
+          "fullName": "Seven folders and progressive access unlocks each subject with one star, leaving window controls independent",
+          "status": "passed",
+          "title": "unlocks each subject with one star, leaving window controls independent",
+          "duration": 0.7339289999999892,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Seven folders and progressive access"
+          ],
+          "fullName": "Seven folders and progressive access blocks underlying applications and shortcuts until the same prerequisites are met",
+          "status": "passed",
+          "title": "blocks underlying applications and shortcuts until the same prerequisites are met",
+          "duration": 0.8830340000000092,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Seven folders and progressive access"
+          ],
+          "fullName": "Seven folders and progressive access does not turn a failed attempt into an unlock or repeat the welcome",
+          "status": "passed",
+          "title": "does not turn a failed attempt into an unlock or repeat the welcome",
+          "duration": 0.23408399999999574,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Seven folders and progressive access"
+          ],
+          "fullName": "Seven folders and progressive access preserves previous subject work and adult overrides without awarding stars",
+          "status": "passed",
+          "title": "preserves previous subject work and adult overrides without awarding stars",
+          "duration": 0.3818170000000123,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Desktop arrangement and saved profiles"
+          ],
+          "fullName": "Desktop arrangement and saved profiles reorders folders and tools safely and retains them exactly once",
+          "status": "passed",
+          "title": "reorders folders and tools safely and retains them exactly once",
+          "duration": 0.43439599999999245,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Desktop arrangement and saved profiles"
+          ],
+          "fullName": "Desktop arrangement and saved profiles round-trips food, purchased room colors and desktop order along with old progress",
+          "status": "passed",
+          "title": "round-trips food, purchased room colors and desktop order along with old progress",
+          "duration": 7.047418999999991,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Desktop arrangement and saved profiles"
+          ],
+          "fullName": "Desktop arrangement and saved profiles migrates the active legacy room color without charging or providing free food",
+          "status": "passed",
+          "title": "migrates the active legacy room color without charging or providing free food",
+          "duration": 1.1308589999999867,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202241112,
+      "endTime": 1796202241130.1309,
+      "status": "passed",
+      "message": "",
+      "name": "src/core/learningPath.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Mi rincón: inventario y migración"
+          ],
+          "fullName": "Mi rincón: inventario y migración compra una mascota una sola vez, sin crear archivos, y conserva el rincón anterior al cargar",
+          "status": "passed",
+          "title": "compra una mascota una sola vez, sin crear archivos, y conserva el rincón anterior al cargar",
+          "duration": 9.701119000000006,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Mi rincón: inventario y migración"
+          ],
+          "fullName": "Mi rincón: inventario y migración destaca cinco mascotas y preserva los diez IDs y dieciocho accesorios anteriores",
+          "status": "passed",
+          "title": "destaca cinco mascotas y preserva los diez IDs y dieciocho accesorios anteriores",
+          "duration": 3.034335999999996,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Mi rincón: inventario y migración"
+          ],
+          "fullName": "Mi rincón: inventario y migración compra, cuida y vuelve a cargar pet-capibara con nombre y accesorios",
+          "status": "passed",
+          "title": "compra, cuida y vuelve a cargar pet-capibara con nombre y accesorios",
+          "duration": 1.2571189999999888,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Mi rincón: inventario y migración"
+          ],
+          "fullName": "Mi rincón: inventario y migración compra, cuida y vuelve a cargar pet-serpiente con nombre y accesorios",
+          "status": "passed",
+          "title": "compra, cuida y vuelve a cargar pet-serpiente con nombre y accesorios",
+          "duration": 0.596209999999985,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Mi rincón: inventario y migración"
+          ],
+          "fullName": "Mi rincón: inventario y migración compra, cuida y vuelve a cargar pet-gallo con nombre y accesorios",
+          "status": "passed",
+          "title": "compra, cuida y vuelve a cargar pet-gallo con nombre y accesorios",
+          "duration": 4.327699999999993,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Mi rincón: inventario y migración"
+          ],
+          "fullName": "Mi rincón: inventario y migración oculta stickers de la tienda sin eliminar compras anteriores",
+          "status": "passed",
+          "title": "oculta stickers de la tienda sin eliminar compras anteriores",
+          "duration": 0.44178700000003346,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Mi rincón: inventario y migración"
+          ],
+          "fullName": "Mi rincón: inventario y migración migra sin modificar el pizarrón ni equipos comprados y conserva las mascotas anteriores",
+          "status": "passed",
+          "title": "migra sin modificar el pizarrón ni equipos comprados y conserva las mascotas anteriores",
+          "duration": 0.4349369999999908,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Mi rincón: inventario y migración"
+          ],
+          "fullName": "Mi rincón: inventario y migración rechaza mascotas no compradas y depura necesidades, nombres, equipos y piezas dañadas",
+          "status": "passed",
+          "title": "rechaza mascotas no compradas y depura necesidades, nombres, equipos y piezas dañadas",
+          "duration": 0.5020579999999768,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Mi rincón: inventario y migración"
+          ],
+          "fullName": "Mi rincón: inventario y migración guarda las necesidades y los nombres por mascota sin afectar las piezas del pizarrón",
+          "status": "passed",
+          "title": "guarda las necesidades y los nombres por mascota sin afectar las piezas del pizarrón",
+          "duration": 0.9557839999999942,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Cuidados tranquilos de la mascota"
+          ],
+          "fullName": "Cuidados tranquilos de la mascota cada acción tiene efectos propios, siempre limitados y sin modificar su entrada",
+          "status": "passed",
+          "title": "cada acción tiene efectos propios, siempre limitados y sin modificar su entrada",
+          "duration": 12.246936000000005,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Cuidados tranquilos de la mascota"
+          ],
+          "fullName": "Cuidados tranquilos de la mascota solo disminuye un punto por minuto de sesión activa, con un límite amable de 40",
+          "status": "passed",
+          "title": "solo disminuye un punto por minuto de sesión activa, con un límite amable de 40",
+          "duration": 1.1120809999999892,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Cuidados tranquilos de la mascota"
+          ],
+          "fullName": "Cuidados tranquilos de la mascota no descuenta necesidades al cargar, aunque haya pasado mucho tiempo o se cargue varias veces",
+          "status": "passed",
+          "title": "no descuenta necesidades al cargar, aunque haya pasado mucho tiempo o se cargue varias veces",
+          "duration": 1.238582000000008,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Cuidados tranquilos de la mascota"
+          ],
+          "fullName": "Cuidados tranquilos de la mascota nunca comparte referencias mutables entre mascotas y limita los contadores",
+          "status": "passed",
+          "title": "nunca comparte referencias mutables entre mascotas y limita los contadores",
+          "duration": 0.4327339999999822,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202240957,
+      "endTime": 1796202240997.4326,
+      "status": "passed",
+      "message": "",
+      "name": "src/core/pets.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Gemalte Bilder"
+          ],
+          "fullName": "Gemalte Bilder bekommen gültige, eindeutige IDs",
+          "status": "passed",
+          "title": "bekommen gültige, eindeutige IDs",
+          "duration": 2.8775990000000036,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Gemalte Bilder"
+          ],
+          "fullName": "Gemalte Bilder werden als Text verpackt und wieder ausgepackt",
+          "status": "passed",
+          "title": "werden als Text verpackt und wieder ausgepackt",
+          "duration": 1.6575640000000078,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Gemalte Bilder"
+          ],
+          "fullName": "Gemalte Bilder werden gespeichert, geladen und mitgenommen",
+          "status": "passed",
+          "title": "werden gespeichert, geladen und mitgenommen",
+          "duration": 1.2594229999999982,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Gemalte Bilder"
+          ],
+          "fullName": "Gemalte Bilder kommen aus einer Spielstand-Datei zurück – nur gültige",
+          "status": "passed",
+          "title": "kommen aus einer Spielstand-Datei zurück – nur gültige",
+          "duration": 0.35258300000000986,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Gemalte Bilder"
+          ],
+          "fullName": "Gemalte Bilder werden aufgeräumt, wenn keine Datei mehr auf sie zeigt",
+          "status": "passed",
+          "title": "werden aufgeräumt, wenn keine Datei mehr auf sie zeigt",
+          "duration": 0.5288989999999956,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202241451,
+      "endTime": 1796202241457.5288,
+      "status": "passed",
+      "message": "",
+      "name": "src/core/pictures.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Dibujitos comprables del corredor"
+          ],
+          "fullName": "Dibujitos comprables del corredor includes a free default and four different paid styles",
+          "status": "passed",
+          "title": "includes a free default and four different paid styles",
+          "duration": 2.2221079999999915,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Dibujitos comprables del corredor"
+          ],
+          "fullName": "Dibujitos comprables del corredor buys runner-nube exactly once and preserves ownership and equipped style after loading",
+          "status": "passed",
+          "title": "buys runner-nube exactly once and preserves ownership and equipped style after loading",
+          "duration": 3.080916000000002,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Dibujitos comprables del corredor"
+          ],
+          "fullName": "Dibujitos comprables del corredor buys runner-sol exactly once and preserves ownership and equipped style after loading",
+          "status": "passed",
+          "title": "buys runner-sol exactly once and preserves ownership and equipped style after loading",
+          "duration": 0.5259149999999977,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Dibujitos comprables del corredor"
+          ],
+          "fullName": "Dibujitos comprables del corredor buys runner-pop exactly once and preserves ownership and equipped style after loading",
+          "status": "passed",
+          "title": "buys runner-pop exactly once and preserves ownership and equipped style after loading",
+          "duration": 0.39390500000001794,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Dibujitos comprables del corredor"
+          ],
+          "fullName": "Dibujitos comprables del corredor buys runner-cosmos exactly once and preserves ownership and equipped style after loading",
+          "status": "passed",
+          "title": "buys runner-cosmos exactly once and preserves ownership and equipped style after loading",
+          "duration": 0.3507900000000177,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Dibujitos comprables del corredor"
+          ],
+          "fullName": "Dibujitos comprables del corredor uses the catalog price and keeps consecutive purchases above zero",
+          "status": "passed",
+          "title": "uses the catalog price and keeps consecutive purchases above zero",
+          "duration": 0.21520500000002585,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202241131,
+      "endTime": 1796202241138.3508,
+      "status": "passed",
+      "message": "",
+      "name": "src/core/runner.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "spokenText"
+          ],
+          "fullName": "spokenText liest IP-Nummern Stück für Stück",
+          "status": "passed",
+          "title": "liest IP-Nummern Stück für Stück",
+          "duration": 1.6846850000000018,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "spokenText"
+          ],
+          "fullName": "spokenText liest Adressen mit Punkt, auch mit Umlauten",
+          "status": "passed",
+          "title": "liest Adressen mit Punkt, auch mit Umlauten",
+          "duration": 0.19741799999999898,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "spokenText"
+          ],
+          "fullName": "spokenText lässt normale Zahlen und Sätze in Ruhe",
+          "status": "passed",
+          "title": "lässt normale Zahlen und Sätze in Ruhe",
+          "duration": 0.13113799999999287,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "speechChunks"
+          ],
+          "fullName": "speechChunks lässt kurze Texte ganz",
+          "status": "passed",
+          "title": "lässt kurze Texte ganz",
+          "duration": 0.7594080000000076,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "speechChunks"
+          ],
+          "fullName": "speechChunks teilt lange Texte an Satzenden",
+          "status": "passed",
+          "title": "teilt lange Texte an Satzenden",
+          "duration": 0.3146849999999972,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202241512,
+      "endTime": 1796202241515.3147,
+      "status": "passed",
+      "message": "",
+      "name": "src/core/speech.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Spielstand"
+          ],
+          "fullName": "Spielstand übersteht Speichern und Laden unverändert",
+          "status": "passed",
+          "title": "übersteht Speichern und Laden unverändert",
+          "duration": 8.212300000000027,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Spielstand"
+          ],
+          "fullName": "Spielstand startet leer, wenn noch nichts gespeichert ist oder der Speicher kaputt ist",
+          "status": "passed",
+          "title": "startet leer, wenn noch nichts gespeichert ist oder der Speicher kaputt ist",
+          "duration": 0.37285300000002053,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Spielstand"
+          ],
+          "fullName": "Spielstand lässt sich als Datei sichern und wieder laden",
+          "status": "passed",
+          "title": "lässt sich als Datei sichern und wieder laden",
+          "duration": 0.83368999999999,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Spielstand"
+          ],
+          "fullName": "Spielstand lehnt fremde und leere Dateien verständlich ab",
+          "status": "passed",
+          "title": "lehnt fremde und leere Dateien verständlich ab",
+          "duration": 0.836874000000023,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Spielstand"
+          ],
+          "fullName": "Spielstand repariert kaputte Profile, statt abzustürzen",
+          "status": "passed",
+          "title": "repariert kaputte Profile, statt abzustürzen",
+          "duration": 0.5812290000000075,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Spielstand"
+          ],
+          "fullName": "Spielstand behält „alles offen“ und geschenkte Bytes",
+          "status": "passed",
+          "title": "behält „alles offen“ und geschenkte Bytes",
+          "duration": 0.44719600000001947,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Spielstand"
+          ],
+          "fullName": "Spielstand nimmt gemalte Bilder mit in die Datei – und lässt nur gültige wieder herein",
+          "status": "passed",
+          "title": "nimmt gemalte Bilder mit in die Datei – und lässt nur gültige wieder herein",
+          "duration": 4.5757939999999735,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Spielstand"
+          ],
+          "fullName": "Spielstand verwirft doppelte Profile und begrenzt die Anzahl",
+          "status": "passed",
+          "title": "verwirft doppelte Profile und begrenzt die Anzahl",
+          "duration": 2.2812870000000203,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Spielstand"
+          ],
+          "fullName": "Spielstand übernimmt geladene Profile: gleiche ID ersetzt, neue kommen dazu",
+          "status": "passed",
+          "title": "übernimmt geladene Profile: gleiche ID ersetzt, neue kommen dazu",
+          "duration": 0.4159379999999828,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202240763,
+      "endTime": 1796202240781.416,
+      "status": "passed",
+      "message": "",
+      "name": "src/core/storage.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Techy OS 0.2.2"
+          ],
+          "fullName": "Techy OS 0.2.2 separa las estrellas de la dificultad",
+          "status": "passed",
+          "title": "separa las estrellas de la dificultad",
+          "duration": 4.926094000000035,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Techy OS 0.2.2"
+          ],
+          "fullName": "Techy OS 0.2.2 conserva la dificultad desbloqueada de un perfil anterior",
+          "status": "passed",
+          "title": "conserva la dificultad desbloqueada de un perfil anterior",
+          "duration": 0.23547499999995125,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Techy OS 0.2.2"
+          ],
+          "fullName": "Techy OS 0.2.2 compra y conserva cada producto de la tienda",
+          "status": "passed",
+          "title": "compra y conserva cada producto de la tienda",
+          "duration": 43.51183900000001,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202240199,
+      "endTime": 1796202240248.5117,
+      "status": "passed",
+      "message": "",
+      "name": "src/core/techy022.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Actualización0.5: cuentas y progreso"
+          ],
+          "fullName": "Actualización0.5: cuentas y progreso comprueba usuario y contraseña sin guardar la contraseña en exportaciones",
+          "status": "passed",
+          "title": "comprueba usuario y contraseña sin guardar la contraseña en exportaciones",
+          "duration": 289.64389300000005,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Actualización0.5: cuentas y progreso"
+          ],
+          "fullName": "Actualización0.5: cuentas y progreso valida entradas y sanea únicamente campos permitidos",
+          "status": "passed",
+          "title": "valida entradas y sanea únicamente campos permitidos",
+          "duration": 56.55036199999995,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Actualización0.5: cuentas y progreso"
+          ],
+          "fullName": "Actualización0.5: cuentas y progreso resta exactamente una estrella por error y conserva mejores resultados",
+          "status": "passed",
+          "title": "resta exactamente una estrella por error y conserva mejores resultados",
+          "duration": 1.0815039999999954,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Actualización0.5: cuentas y progreso"
+          ],
+          "fullName": "Actualización0.5: cuentas y progreso seis niveles individuales conservan el ID previo y exigen al menos una estrella",
+          "status": "passed",
+          "title": "seis niveles individuales conservan el ID previo y exigen al menos una estrella",
+          "duration": 0.3767289999999548,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202240165,
+      "endTime": 1796202240512.3767,
+      "status": "passed",
+      "message": "",
+      "name": "src/core/upgrade050.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Voz española con pausas y tono alegre"
+          ],
+          "fullName": "Voz española con pausas y tono alegre nunca usa la voz alemana y aplica tono/velocidad",
+          "status": "passed",
+          "title": "nunca usa la voz alemana y aplica tono/velocidad",
+          "duration": 19.30667299999999,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Voz española con pausas y tono alegre"
+          ],
+          "fullName": "Voz española con pausas y tono alegre respira entre frases, avanza una sola vez y cancela pendientes al cambiar de actividad",
+          "status": "passed",
+          "title": "respira entre frases, avanza una sola vez y cancela pendientes al cambiar de actividad",
+          "duration": 6.773386000000016,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Voz española con pausas y tono alegre"
+          ],
+          "fullName": "Voz española con pausas y tono alegre permite ajustar la voz y usa otra voz española si la anterior dejó de existir",
+          "status": "passed",
+          "title": "permite ajustar la voz y usa otra voz española si la anterior dejó de existir",
+          "duration": 4.292536000000041,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Voz española con pausas y tono alegre"
+          ],
+          "fullName": "Voz española con pausas y tono alegre respeta apagar voz, permite escuchar manualmente y divide lecturas largas",
+          "status": "passed",
+          "title": "respeta apagar voz, permite escuchar manualmente y divide lecturas largas",
+          "duration": 0.9482719999999745,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202241052,
+      "endTime": 1796202241083.9482,
+      "status": "passed",
+      "message": "",
+      "name": "src/core/voice050.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "color menu viewport bounds"
+          ],
+          "fullName": "color menu viewport bounds moves the full expanded submenu up and left near the bottom edge",
+          "status": "passed",
+          "title": "moves the full expanded submenu up and left near the bottom edge",
+          "duration": 1.755632999999989,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "color menu viewport bounds"
+          ],
+          "fullName": "color menu viewport bounds makes an oversized menu scrollable on a small screen",
+          "status": "passed",
+          "title": "makes an oversized menu scrollable on a small screen",
+          "duration": 0.294304000000011,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "color menu viewport bounds"
+          ],
+          "fullName": "color menu viewport bounds keeps enough room at the upper edge",
+          "status": "passed",
+          "title": "keeps enough room at the upper edge",
+          "duration": 0.24274700000000848,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202241526,
+      "endTime": 1796202241528.2942,
+      "status": "passed",
+      "message": "",
+      "name": "src/os/popupPosition.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Fensterverwaltung"
+          ],
+          "fullName": "Fensterverwaltung öffnet ein Fenster mittig und fokussiert es",
+          "status": "passed",
+          "title": "öffnet ein Fenster mittig und fokussiert es",
+          "duration": 3.1098499999999945,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Fensterverwaltung"
+          ],
+          "fullName": "Fensterverwaltung öffnet jede App nur einmal und holt sie nach vorn",
+          "status": "passed",
+          "title": "öffnet jede App nur einmal und holt sie nach vorn",
+          "duration": 0.4851929999999811,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Fensterverwaltung"
+          ],
+          "fullName": "Fensterverwaltung verkleinert und stellt wieder her – auch ein großes Fenster bleibt groß",
+          "status": "passed",
+          "title": "verkleinert und stellt wieder her – auch ein großes Fenster bleibt groß",
+          "duration": 0.32848599999999806,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Fensterverwaltung"
+          ],
+          "fullName": "Fensterverwaltung gibt beim Schließen den Fokus an das oberste Fenster",
+          "status": "passed",
+          "title": "gibt beim Schließen den Fokus an das oberste Fenster",
+          "duration": 0.2275939999999821,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Fensterverwaltung"
+          ],
+          "fullName": "Fensterverwaltung fokussieren ohne Änderung liefert denselben Zustand",
+          "status": "passed",
+          "title": "fokussieren ohne Änderung liefert denselben Zustand",
+          "duration": 0.1562759999999912,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Fensterverwaltung"
+          ],
+          "fullName": "Fensterverwaltung verschiebt nur normale Fenster und hält die Titelleiste erreichbar",
+          "status": "passed",
+          "title": "verschiebt nur normale Fenster und hält die Titelleiste erreichbar",
+          "duration": 0.579876999999982,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Fensterverwaltung"
+          ],
+          "fullName": "Fensterverwaltung hält beim Ändern der Größe die Mindestgröße ein",
+          "status": "passed",
+          "title": "hält beim Ändern der Größe die Mindestgröße ein",
+          "duration": 0.41687000000001717,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Fensterverwaltung"
+          ],
+          "fullName": "Fensterverwaltung passt Fenster an einen kleineren Bildschirm an",
+          "status": "passed",
+          "title": "passt Fenster an einen kleineren Bildschirm an",
+          "duration": 0.9514680000000055,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202241309,
+      "endTime": 1796202241314.9514,
+      "status": "passed",
+      "message": "",
+      "name": "src/os/windows.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "diccionario de animales"
+          ],
+          "fullName": "diccionario de animales contiene las 19 especies, sin IDs ni nombres científicos duplicados",
+          "status": "passed",
+          "title": "contiene las 19 especies, sin IDs ni nombres científicos duplicados",
+          "duration": 15.383255999999989,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "diccionario de animales"
+          ],
+          "fullName": "diccionario de animales busca nombres con mayúsculas, tildes, diéresis y caracteres descompuestos",
+          "status": "passed",
+          "title": "busca nombres con mayúsculas, tildes, diéresis y caracteres descompuestos",
+          "duration": 0.9809819999999831,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "diccionario de animales"
+          ],
+          "fullName": "diccionario de animales mantiene la ñ diferente de n al buscar hábitats",
+          "status": "passed",
+          "title": "mantiene la ñ diferente de n al buscar hábitats",
+          "duration": 1.8571369999999945,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "diccionario de animales"
+          ],
+          "fullName": "diccionario de animales reconoce alias y nombres científicos, y no inventa animales ausentes",
+          "status": "passed",
+          "title": "reconoce alias y nombres científicos, y no inventa animales ausentes",
+          "duration": 1.3835100000000011,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "diccionario de animales"
+          ],
+          "fullName": "diccionario de animales combina todos los términos y permite explorar grupos y dietas",
+          "status": "passed",
+          "title": "combina todos los términos y permite explorar grupos y dietas",
+          "duration": 0.8073300000000074,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "diccionario de animales"
+          ],
+          "fullName": "diccionario de animales encuentra alimentos concretos, explicaciones y curiosidades de la ficha",
+          "status": "passed",
+          "title": "encuentra alimentos concretos, explicaciones y curiosidades de la ficha",
+          "duration": 1.2688470000000223,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "diccionario de animales"
+          ],
+          "fullName": "diccionario de animales combina filtros de grupo, dieta y columna con la consulta",
+          "status": "passed",
+          "title": "combina filtros de grupo, dieta y columna con la consulta",
+          "duration": 0.549509999999998,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "diccionario de animales"
+          ],
+          "fullName": "diccionario de animales una consulta vacía permite explorar y una consulta solo de signos no devuelve coincidencias",
+          "status": "passed",
+          "title": "una consulta vacía permite explorar y una consulta solo de signos no devuelve coincidencias",
+          "duration": 0.8586369999999874,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "diccionario de animales"
+          ],
+          "fullName": "diccionario de animales precisa las dietas de adultos y no generaliza a todos los peces o reptiles",
+          "status": "passed",
+          "title": "precisa las dietas de adultos y no generaliza a todos los peces o reptiles",
+          "duration": 1.143747999999988,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "diccionario de animales"
+          ],
+          "fullName": "diccionario de animales genera fichas de texto con el contenido completo, dos curiosidades y fuentes",
+          "status": "passed",
+          "title": "genera fichas de texto con el contenido completo, dos curiosidades y fuentes",
+          "duration": 4.582234,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202240873,
+      "endTime": 1796202240902.5823,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/animales/model.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "advanced Internet chapters"
+          ],
+          "fullName": "advanced Internet chapters supplies fifteen distinct four-task levels with answerable options",
+          "status": "passed",
+          "title": "supplies fifteen distinct four-task levels with answerable options",
+          "duration": 17.573915,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "advanced Internet chapters"
+          ],
+          "fullName": "advanced Internet chapters accepts ordered cards exactly once and rejects the wrong card or slot",
+          "status": "passed",
+          "title": "accepts ordered cards exactly once and rejects the wrong card or slot",
+          "duration": 0.3425070000000119,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "advanced Internet chapters"
+          ],
+          "fullName": "advanced Internet chapters choice rotation preserves all options without mutating source data",
+          "status": "passed",
+          "title": "choice rotation preserves all options without mutating source data",
+          "duration": 0.7735289999999964,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "advanced Internet chapters"
+          ],
+          "fullName": "advanced Internet chapters uses demonstration hostnames only in its simulated address bars",
+          "status": "passed",
+          "title": "uses demonstration hostnames only in its simulated address bars",
+          "duration": 0.6167019999999752,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202240563,
+      "endTime": 1796202240582.6167,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/internet/advancedModel.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Netze"
+          ],
+          "fullName": "Netze kennt Kabel in beide Richtungen",
+          "status": "passed",
+          "title": "kennt Kabel in beide Richtungen",
+          "duration": 1.4741179999999758,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Netze"
+          ],
+          "fullName": "Netze findet, wer erreichbar ist – auch wenn ein Kabel reißt",
+          "status": "passed",
+          "title": "findet, wer erreichbar ist – auch wenn ein Kabel reißt",
+          "duration": 0.9327400000000239,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Netze"
+          ],
+          "fullName": "Netze erkennt Brücken: ein Ring hält, ein Stern nicht",
+          "status": "passed",
+          "title": "erkennt Brücken: ein Ring hält, ein Stern nicht",
+          "duration": 0.4728450000000066,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Netze"
+          ],
+          "fullName": "Netze sucht den kürzesten Weg und den nächsten Schritt",
+          "status": "passed",
+          "title": "sucht den kürzesten Weg und den nächsten Schritt",
+          "duration": 4.624527999999998,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Netze"
+          ],
+          "fullName": "Netze bewegt Pakete gleichmäßig entlang eines Weges",
+          "status": "passed",
+          "title": "bewegt Pakete gleichmäßig entlang eines Weges",
+          "duration": 0.4309910000000059,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Netze"
+          ],
+          "fullName": "Netze schneidet einen Weg ab und glättet Kurven",
+          "status": "passed",
+          "title": "schneidet einen Weg ab und glättet Kurven",
+          "duration": 1.014993000000004,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Tempo"
+          ],
+          "fullName": "Tempo rechnet mit Licht im Glasfaserkabel",
+          "status": "passed",
+          "title": "rechnet mit Licht im Glasfaserkabel",
+          "duration": 0.25368300000002364,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Tempo"
+          ],
+          "fullName": "Tempo misst Entfernungen auf der Erde",
+          "status": "passed",
+          "title": "misst Entfernungen auf der Erde",
+          "duration": 0.19046800000000985,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Geheimschrift"
+          ],
+          "fullName": "Geheimschrift verschiebt Buchstaben und lässt den Rest",
+          "status": "passed",
+          "title": "verschiebt Buchstaben und lässt den Rest",
+          "duration": 0.3009349999999813,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Adressen lesen"
+          ],
+          "fullName": "Adressen lesen findet den Rechnernamen",
+          "status": "passed",
+          "title": "findet den Rechnernamen",
+          "duration": 0.47440699999998515,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Adressen lesen"
+          ],
+          "fullName": "Adressen lesen weiß, wem eine Adresse wirklich gehört",
+          "status": "passed",
+          "title": "weiß, wem eine Adresse wirklich gehört",
+          "duration": 0.27058899999997266,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Adressen lesen"
+          ],
+          "fullName": "Adressen lesen erkennt https",
+          "status": "passed",
+          "title": "erkennt https",
+          "duration": 1.95446400000003,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Inhalte"
+          ],
+          "fullName": "Inhalte hat bei jeder Adresse genau eine richtige Antwort",
+          "status": "passed",
+          "title": "hat bei jeder Adresse genau eine richtige Antwort",
+          "duration": 0.5459349999999858,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Inhalte"
+          ],
+          "fullName": "Inhalte nutzt nur Adressen aus den Beispiel-Bereichen",
+          "status": "passed",
+          "title": "nutzt nur Adressen aus den Beispiel-Bereichen",
+          "duration": 0.30403000000001157,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Inhalte"
+          ],
+          "fullName": "Inhalte sagt bei Anmeldeseiten ehrlich, was sicher ist",
+          "status": "passed",
+          "title": "sagt bei Anmeldeseiten ehrlich, was sicher ist",
+          "duration": 0.10552000000001271,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Inhalte"
+          ],
+          "fullName": "Inhalte kann jedes Geheimwort ver- und entschlüsseln",
+          "status": "passed",
+          "title": "kann jedes Geheimwort ver- und entschlüsseln",
+          "duration": 0.1620749999999589,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202241207,
+      "endTime": 1796202241221.304,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/internet/net.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Español: seis niveles reales"
+          ],
+          "fullName": "Español: seis niveles reales ofrece variantes, opciones únicas y una respuesta para cada letra o palabra",
+          "status": "passed",
+          "title": "ofrece variantes, opciones únicas y una respuesta para cada letra o palabra",
+          "duration": 13.887094999999988,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Español: seis niveles reales"
+          ],
+          "fullName": "Español: seis niveles reales cada palabra larga, minúscula o con tilde se construye sin reutilizar piezas",
+          "status": "passed",
+          "title": "cada palabra larga, minúscula o con tilde se construye sin reutilizar piezas",
+          "duration": 3.3310129999999845,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Español: seis niveles reales"
+          ],
+          "fullName": "Español: seis niveles reales las seis lecturas tienen seis pares distintos de comprensión y conservan el texto disponible",
+          "status": "passed",
+          "title": "las seis lecturas tienen seis pares distintos de comprensión y conservan el texto disponible",
+          "duration": 15.269618000000008,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202240768,
+      "endTime": 1796202240800.2695,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/lenguaje/levels050.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Lenguaje: letras y palabras sin respuestas ambiguas"
+          ],
+          "fullName": "Lenguaje: letras y palabras sin respuestas ambiguas incluye Ñ/ñ y combina ambas direcciones de mayúscula y minúscula",
+          "status": "passed",
+          "title": "incluye Ñ/ñ y combina ambas direcciones de mayúscula y minúscula",
+          "duration": 32.47473100000002,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Lenguaje: letras y palabras sin respuestas ambiguas"
+          ],
+          "fullName": "Lenguaje: letras y palabras sin respuestas ambiguas nombra cada ilustración y ofrece una sola respuesta correcta",
+          "status": "passed",
+          "title": "nombra cada ilustración y ofrece una sola respuesta correcta",
+          "duration": 75.18393900000001,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Lenguaje: letras y palabras sin respuestas ambiguas"
+          ],
+          "fullName": "Lenguaje: letras y palabras sin respuestas ambiguas permite palabras cortas, letras repetidas y Ñ sin reutilizar fichas",
+          "status": "passed",
+          "title": "permite palabras cortas, letras repetidas y Ñ sin reutilizar fichas",
+          "duration": 1.0614140000000134,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Lenguaje: letras y palabras sin respuestas ambiguas"
+          ],
+          "fullName": "Lenguaje: letras y palabras sin respuestas ambiguas rechaza una letra incorrecta, un espacio ocupado y un índice inválido",
+          "status": "passed",
+          "title": "rechaza una letra incorrecta, un espacio ocupado y un índice inválido",
+          "duration": 0.25827000000003864,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Lenguaje: letras y palabras sin respuestas ambiguas"
+          ],
+          "fullName": "Lenguaje: letras y palabras sin respuestas ambiguas ofrece un cuento original breve y dos preguntas literales con respuesta única",
+          "status": "passed",
+          "title": "ofrece un cuento original breve y dos preguntas literales con respuesta única",
+          "duration": 0.46874800000000505,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Lecturas cortas 0.4: contenido y comprensión"
+          ],
+          "fullName": "Lecturas cortas 0.4: contenido y comprensión conserva el primer cuento y suma cinco lecturas con IDs distintos",
+          "status": "passed",
+          "title": "conserva el primer cuento y suma cinco lecturas con IDs distintos",
+          "duration": 4.457356000000004,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Lecturas cortas 0.4: contenido y comprensión"
+          ],
+          "fullName": "Lecturas cortas 0.4: contenido y comprensión presenta cada cuento en tres páginas de lectura breve, sin saltos vacíos",
+          "status": "passed",
+          "title": "presenta cada cuento en tres páginas de lectura breve, sin saltos vacíos",
+          "duration": 1.061824999999999,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Lecturas cortas 0.4: contenido y comprensión"
+          ],
+          "fullName": "Lecturas cortas 0.4: contenido y comprensión incluye dos preguntas literales con tres opciones y una respuesta en el relato",
+          "status": "passed",
+          "title": "incluye dos preguntas literales con tres opciones y una respuesta en el relato",
+          "duration": 7.062583000000018,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Libro de historias: guardado acotado y secuencia coherente"
+          ],
+          "fullName": "Libro de historias: guardado acotado y secuencia coherente restaura un borrador y mantiene exactamente cuatro viñetas por función",
+          "status": "passed",
+          "title": "restaura un borrador y mantiene exactamente cuatro viñetas por función",
+          "duration": 0.6519349999999804,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Libro de historias: guardado acotado y secuencia coherente"
+          ],
+          "fullName": "Libro de historias: guardado acotado y secuencia coherente no acepta personajes como finales ni tarjetas desconocidas de datos importados",
+          "status": "passed",
+          "title": "no acepta personajes como finales ni tarjetas desconocidas de datos importados",
+          "duration": 0.38193699999999353,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Libro de historias: guardado acotado y secuencia coherente"
+          ],
+          "fullName": "Libro de historias: guardado acotado y secuencia coherente coloca sin mutar el borrador y solo acepta el rol de la viñeta",
+          "status": "passed",
+          "title": "coloca sin mutar el borrador y solo acepta el rol de la viñeta",
+          "duration": 0.23180999999999585,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Libro de historias: guardado acotado y secuencia coherente"
+          ],
+          "fullName": "Libro de historias: guardado acotado y secuencia coherente todas las tarjetas tienen rol, frase y continuación; nunca produce undefined",
+          "status": "passed",
+          "title": "todas las tarjetas tienen rol, frase y continuación; nunca produce undefined",
+          "duration": 1.9828560000000834,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202240200,
+      "endTime": 1796202240325.983,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/lenguaje/model.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Farbeimer"
+          ],
+          "fullName": "Farbeimer füllt die Fläche im Rahmen und wächst ein Pixel unter die Linie",
+          "status": "passed",
+          "title": "füllt die Fläche im Rahmen und wächst ein Pixel unter die Linie",
+          "duration": 3.2209170000000142,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Farbeimer"
+          ],
+          "fullName": "Farbeimer füllt draußen rund um den Rahmen herum",
+          "status": "passed",
+          "title": "füllt draußen rund um den Rahmen herum",
+          "duration": 0.5887500000000045,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Farbeimer"
+          ],
+          "fullName": "Farbeimer tut nichts, wenn die Fläche schon diese Farbe hat oder der Klick daneben liegt",
+          "status": "passed",
+          "title": "tut nichts, wenn die Fläche schon diese Farbe hat oder der Klick daneben liegt",
+          "duration": 0.3005850000000123,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Farbeimer"
+          ],
+          "fullName": "Farbeimer nimmt ähnliche Farben mit (weiche Kanten), aber keine ganz anderen",
+          "status": "passed",
+          "title": "nimmt ähnliche Farben mit (weiche Kanten), aber keine ganz anderen",
+          "duration": 0.3662930000000131,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Farbeimer"
+          ],
+          "fullName": "Farbeimer rechnet Farben hin und zurück",
+          "status": "passed",
+          "title": "rechnet Farben hin und zurück",
+          "duration": 0.47430700000001025,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Rückgängig"
+          ],
+          "fullName": "Rückgängig rechnet mit Rechtecken",
+          "status": "passed",
+          "title": "rechnet mit Rechtecken",
+          "duration": 0.5638620000000003,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Rückgängig"
+          ],
+          "fullName": "Rückgängig schneidet einen Ausschnitt aus und setzt ihn wieder ein",
+          "status": "passed",
+          "title": "schneidet einen Ausschnitt aus und setzt ihn wieder ein",
+          "duration": 0.7554920000000038,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Rückgängig"
+          ],
+          "fullName": "Rückgängig vergisst die ältesten Schritte, wenn der Speicher voll ist – der neueste bleibt",
+          "status": "passed",
+          "title": "vergisst die ältesten Schritte, wenn der Speicher voll ist – der neueste bleibt",
+          "duration": 0.49454800000000887,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Malkasten"
+          ],
+          "fullName": "Malkasten wächst mit: Kleine haben weniger Werkzeuge",
+          "status": "passed",
+          "title": "wächst mit: Kleine haben weniger Werkzeuge",
+          "duration": 1.932641000000018,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Malkasten"
+          ],
+          "fullName": "Malkasten hat eindeutige Farben, Stempel und Aufgaben",
+          "status": "passed",
+          "title": "hat eindeutige Farben, Stempel und Aufgaben",
+          "duration": 0.5344479999999976,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Malkasten"
+          ],
+          "fullName": "Malkasten hat sechs Ausmalbilder mit gültigen Pfaden",
+          "status": "passed",
+          "title": "hat sechs Ausmalbilder mit gültigen Pfaden",
+          "duration": 12.055667000000028,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202240651,
+      "endTime": 1796202240673.0557,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/malkasten/paint.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Retos visuales de Matemática"
+          ],
+          "fullName": "Retos visuales de Matemática mantiene cantidades de prepa y opciones únicas con una respuesta válida",
+          "status": "passed",
+          "title": "mantiene cantidades de prepa y opciones únicas con una respuesta válida",
+          "duration": 345.10920500000003,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Retos visuales de Matemática"
+          ],
+          "fullName": "Retos visuales de Matemática termina y conserva opciones válidas incluso con azar constante en sus extremos",
+          "status": "passed",
+          "title": "termina y conserva opciones válidas incluso con azar constante en sus extremos",
+          "duration": 19.478492999999958,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Retos visuales de Matemática"
+          ],
+          "fullName": "Retos visuales de Matemática distingue más, menos e igual sin depender del lado de la pantalla",
+          "status": "passed",
+          "title": "distingue más, menos e igual sin depender del lado de la pantalla",
+          "duration": 8.006209000000013,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Retos visuales de Matemática"
+          ],
+          "fullName": "Retos visuales de Matemática cada figura tiene exactamente una caja y todas las cajas se usan",
+          "status": "passed",
+          "title": "cada figura tiene exactamente una caja y todas las cajas se usan",
+          "duration": 39.039810999999986,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "seis niveles de matemática"
+          ],
+          "fullName": "seis niveles de matemática mantiene soluciones y distractores correctos con rangos crecientes y secuencias descendentes",
+          "status": "passed",
+          "title": "mantiene soluciones y distractores correctos con rangos crecientes y secuencias descendentes",
+          "duration": 29.99427300000002,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "seis niveles de matemática"
+          ],
+          "fullName": "seis niveles de matemática cada nivel ofrece una experiencia distinta usando el mismo azar",
+          "status": "passed",
+          "title": "cada nivel ofrece una experiencia distinta usando el mismo azar",
+          "duration": 1.3574520000000803,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "seis niveles de matemática"
+          ],
+          "fullName": "seis niveles de matemática las clasificaciones dobles y triples conservan una única caja válida por figura",
+          "status": "passed",
+          "title": "las clasificaciones dobles y triples conservan una única caja válida por figura",
+          "duration": 8.590330999999992,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202239949,
+      "endTime": 1796202240400.5903,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/matematica/model.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "music projects"
+          ],
+          "fullName": "music projects toggles independent beats without mutating the saved project",
+          "status": "passed",
+          "title": "toggles independent beats without mutating the saved project",
+          "duration": 1.5214190000000087,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "music projects"
+          ],
+          "fullName": "music projects keeps imported tempo, instruments and notes bounded",
+          "status": "passed",
+          "title": "keeps imported tempo, instruments and notes bounded",
+          "duration": 0.8133389999999849,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "music projects"
+          ],
+          "fullName": "music projects caps recording length and supports backup round trips",
+          "status": "passed",
+          "title": "caps recording length and supports backup round trips",
+          "duration": 0.8897240000000011,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "music projects"
+          ],
+          "fullName": "music projects ignores dragging outside the sequencer",
+          "status": "passed",
+          "title": "ignores dragging outside the sequencer",
+          "duration": 0.3156970000000001,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202241489,
+      "endTime": 1796202241492.3157,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/musica/model.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Linterna: reachable targets"
+          ],
+          "fullName": "Linterna: reachable targets keeps six levels inside small, tall and maximized areas without overlap",
+          "status": "passed",
+          "title": "keeps six levels inside small, tall and maximized areas without overlap",
+          "duration": 15.422094000000016,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Linterna: reachable targets"
+          ],
+          "fullName": "Linterna: reachable targets uses the displayed rectangle after moving/maximizing",
+          "status": "passed",
+          "title": "uses the displayed rectangle after moving/maximizing",
+          "duration": 0.9838869999999815,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202240764,
+      "endTime": 1796202240780.984,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/maus/lampModel.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "pixel art"
+          ],
+          "fullName": "pixel art draws a fast continuous stroke without holes",
+          "status": "passed",
+          "title": "draws a fast continuous stroke without holes",
+          "duration": 3.0168180000000007,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "pixel art"
+          ],
+          "fullName": "pixel art fills only the connected color without crossing a line",
+          "status": "passed",
+          "title": "fills only the connected color without crossing a line",
+          "duration": 0.7355310000000088,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "pixel art"
+          ],
+          "fullName": "pixel art does not wrap a fill from one row to the next",
+          "status": "passed",
+          "title": "does not wrap a fill from one row to the next",
+          "duration": 0.26195599999999786,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "pixel art"
+          ],
+          "fullName": "pixel art leaves the undo snapshot intact",
+          "status": "passed",
+          "title": "leaves the undo snapshot intact",
+          "duration": 0.40228799999999865,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "pixel art"
+          ],
+          "fullName": "pixel art retains the hidden grid and repairs imported data",
+          "status": "passed",
+          "title": "retains the hidden grid and repairs imported data",
+          "duration": 1.2075550000000135,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "pixel art"
+          ],
+          "fullName": "pixel art provides a complete editable Techy template",
+          "status": "passed",
+          "title": "provides a complete editable Techy template",
+          "duration": 0.5794060000000059,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202241482,
+      "endTime": 1796202241488.5793,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/pixelart/model.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "the finite programming language"
+          ],
+          "fullName": "the finite programming language repeats the whole group, in order, and reports the parent block and iteration",
+          "status": "passed",
+          "title": "repeats the whole group, in order, and reports the parent block and iteration",
+          "duration": 7.690990999999997,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "the finite programming language"
+          ],
+          "fullName": "the finite programming language stops at the boundary, never runs later instructions and preserves the previous position",
+          "status": "passed",
+          "title": "stops at the boundary, never runs later instructions and preserves the previous position",
+          "duration": 4.937360999999953,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "the finite programming language"
+          ],
+          "fullName": "the finite programming language stops in front of a wall rather than moving through it",
+          "status": "passed",
+          "title": "stops in front of a wall rather than moving through it",
+          "duration": 0.35941300000001775,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "the finite programming language"
+          ],
+          "fullName": "the finite programming language requires ending at the goal, rather than merely passing over it",
+          "status": "passed",
+          "title": "requires ending at the goal, rather than merely passing over it",
+          "duration": 0.18269600000002129,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "the finite programming language"
+          ],
+          "fullName": "the finite programming language can animate a loop without moving and does not leak state between runs",
+          "status": "passed",
+          "title": "can animate a loop without moving and does not leak state between runs",
+          "duration": 0.4869860000000017,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "the finite programming language"
+          ],
+          "fullName": "the finite programming language rejects empty programs and excessive expansion before taking any step",
+          "status": "passed",
+          "title": "rejects empty programs and excessive expansion before taking any step",
+          "duration": 0.7587169999999901,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "the finite programming language"
+          ],
+          "fullName": "the finite programming language rejects malformed repeats, including nested loops, instead of hanging",
+          "status": "passed",
+          "title": "rejects malformed repeats, including nested loops, instead of hanging",
+          "duration": 0.26521100000002207,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "guided programming scenes"
+          ],
+          "fullName": "guided programming scenes provides 12 solvable maps within both code limits",
+          "status": "passed",
+          "title": "provides 12 solvable maps within both code limits",
+          "duration": 0.7851059999999848,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "guided programming scenes"
+          ],
+          "fullName": "guided programming scenes starts every repair puzzle with a program that needs changing",
+          "status": "passed",
+          "title": "starts every repair puzzle with a program that needs changing",
+          "duration": 0.2456809999999905,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "guided programming scenes"
+          ],
+          "fullName": "guided programming scenes starts other guided maps empty and uses real repeat solutions for the repetition lesson",
+          "status": "passed",
+          "title": "starts other guided maps empty and uses real repeat solutions for the repetition lesson",
+          "duration": 0.33589699999998857,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "dragging code blocks"
+          ],
+          "fullName": "dragging code blocks moves an existing block before the drop boundary or to the end without duplication",
+          "status": "passed",
+          "title": "moves an existing block before the drop boundary or to the end without duplication",
+          "duration": 6.274870999999962,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "dragging code blocks"
+          ],
+          "fullName": "dragging code blocks ignores unknown blocks and keeps adjacent self drops stable",
+          "status": "passed",
+          "title": "ignores unknown blocks and keeps adjacent self drops stable",
+          "duration": 0.14941600000003064,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "six programming tiers"
+          ],
+          "fullName": "six programming tiers all 72 maps have legal solutions, valid bounds and unique instruction IDs",
+          "status": "passed",
+          "title": "all 72 maps have legal solutions, valid bounds and unique instruction IDs",
+          "duration": 13.619199999999978,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "six programming tiers"
+          ],
+          "fullName": "six programming tiers repair tasks are actually broken and repetition tasks use real repeated groups at every tier",
+          "status": "passed",
+          "title": "repair tasks are actually broken and repetition tasks use real repeated groups at every tier",
+          "duration": 0.5970820000000003,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "six programming tiers"
+          ],
+          "fullName": "six programming tiers preserves the original first tier and supplies six different collections for each mode",
+          "status": "passed",
+          "title": "preserves the original first tier and supplies six different collections for each mode",
+          "duration": 0.5697509999999966,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202240458,
+      "endTime": 1796202240495.5698,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/programacion/model.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Rechenaufgaben"
+          ],
+          "fullName": "Rechenaufgaben rechnet immer richtig",
+          "status": "passed",
+          "title": "rechnet immer richtig",
+          "duration": 125.07875299999995,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Rechenaufgaben"
+          ],
+          "fullName": "Rechenaufgaben bleibt im Zahlenraum der Stufe",
+          "status": "passed",
+          "title": "bleibt im Zahlenraum der Stufe",
+          "duration": 40.27592000000004,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Rechenaufgaben"
+          ],
+          "fullName": "Rechenaufgaben übt bis 20 vor allem den Zehnerübergang",
+          "status": "passed",
+          "title": "übt bis 20 vor allem den Zehnerübergang",
+          "duration": 0.42738599999995586,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Rechenaufgaben"
+          ],
+          "fullName": "Rechenaufgaben stellt in einer Runde keine Aufgabe doppelt",
+          "status": "passed",
+          "title": "stellt in einer Runde keine Aufgabe doppelt",
+          "duration": 6.682957999999985,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Rechenaufgaben"
+          ],
+          "fullName": "Rechenaufgaben bietet vier verschiedene Antworten mit der richtigen an",
+          "status": "passed",
+          "title": "bietet vier verschiedene Antworten mit der richtigen an",
+          "duration": 1.8475310000000036,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Rechenaufgaben"
+          ],
+          "fullName": "Rechenaufgaben liest die Aufgabe verständlich vor",
+          "status": "passed",
+          "title": "liest die Aufgabe verständlich vor",
+          "duration": 0.41559799999993174,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Rechenaufgaben"
+          ],
+          "fullName": "Rechenaufgaben vergibt Sterne nach richtigen Antworten",
+          "status": "passed",
+          "title": "vergibt Sterne nach richtigen Antworten",
+          "duration": 0.32263799999998355,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202240023,
+      "endTime": 1796202240198.3228,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/rechnen/tasks.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Ciencias sociales: seis niveles con contenido verificable"
+          ],
+          "fullName": "Ciencias sociales: seis niveles con contenido verificable cada pregunta tiene una única respuesta alcanzable y opciones distintas",
+          "status": "passed",
+          "title": "cada pregunta tiene una única respuesta alcanzable y opciones distintas",
+          "duration": 11.783045000000016,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Ciencias sociales: seis niveles con contenido verificable"
+          ],
+          "fullName": "Ciencias sociales: seis niveles con contenido verificable hay doce lecturas propias y una variante real por nivel en las seis rutas",
+          "status": "passed",
+          "title": "hay doce lecturas propias y una variante real por nivel en las seis rutas",
+          "duration": 1.2196630000000255,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Ciencias sociales: seis niveles con contenido verificable"
+          ],
+          "fullName": "Ciencias sociales: seis niveles con contenido verificable el plano tiene nueve celdas distintas y todos los destinos existen",
+          "status": "passed",
+          "title": "el plano tiene nueve celdas distintas y todos los destinos existen",
+          "duration": 0.4749379999999519,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Ciencias sociales: seis niveles con contenido verificable"
+          ],
+          "fullName": "Ciencias sociales: seis niveles con contenido verificable las rutas complejas y la pregunta sobre el origen corresponden a las coordenadas",
+          "status": "passed",
+          "title": "las rutas complejas y la pregunta sobre el origen corresponden a las coordenadas",
+          "duration": 0.28101499999996804,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Ciencias sociales: seis niveles con contenido verificable"
+          ],
+          "fullName": "Ciencias sociales: seis niveles con contenido verificable las secuencias aceptan el paso correcto y rechazan engaños o datos inválidos",
+          "status": "passed",
+          "title": "las secuencias aceptan el paso correcto y rechazan engaños o datos inválidos",
+          "duration": 1.694511000000034,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202240635,
+      "endTime": 1796202240650.6946,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/sociales/levels.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Teclado: seis niveles en todo el recorrido"
+          ],
+          "fullName": "Teclado: seis niveles en todo el recorrido cada reto tiene seis consignas y las secuencias de dedos cambian",
+          "status": "passed",
+          "title": "cada reto tiene seis consignas y las secuencias de dedos cambian",
+          "duration": 3.4321860000000015,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Teclado: seis niveles en todo el recorrido"
+          ],
+          "fullName": "Teclado: seis niveles en todo el recorrido cambia las letras iniciales, finales e interiores y exige la forma solicitada",
+          "status": "passed",
+          "title": "cambia las letras iniciales, finales e interiores y exige la forma solicitada",
+          "duration": 1.1208030000000235,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Teclado: seis niveles en todo el recorrido"
+          ],
+          "fullName": "Teclado: seis niveles en todo el recorrido los cinco extras tienen seis variantes con entradas terminables",
+          "status": "passed",
+          "title": "los cinco extras tienen seis variantes con entradas terminables",
+          "duration": 15.398437999999999,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Teclado: seis niveles en todo el recorrido"
+          ],
+          "fullName": "Teclado: seis niveles en todo el recorrido conserva ñ y tildes en NFC sin contar teclas muertas como errores",
+          "status": "passed",
+          "title": "conserva ñ y tildes en NFC sin contar teclas muertas como errores",
+          "duration": 0.5146280000000161,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202240774,
+      "endTime": 1796202240794.5146,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/tastatur/levels050.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "deutsche Tastatur"
+          ],
+          "fullName": "deutsche Tastatur kennt Z und Y an der richtigen Stelle",
+          "status": "passed",
+          "title": "kennt Z und Y an der richtigen Stelle",
+          "duration": 1.932971000000009,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "deutsche Tastatur"
+          ],
+          "fullName": "deutsche Tastatur kennt Umlaute, ß und Sonderzeichen",
+          "status": "passed",
+          "title": "kennt Umlaute, ß und Sonderzeichen",
+          "duration": 0.9098749999999995,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "deutsche Tastatur"
+          ],
+          "fullName": "deutsche Tastatur nimmt die Umschalttaste der anderen Hand",
+          "status": "passed",
+          "title": "nimmt die Umschalttaste der anderen Hand",
+          "duration": 0.4738059999999962,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "deutsche Tastatur"
+          ],
+          "fullName": "deutsche Tastatur ordnet Finger zu",
+          "status": "passed",
+          "title": "ordnet Finger zu",
+          "duration": 0.26775499999999397,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "deutsche Tastatur"
+          ],
+          "fullName": "deutsche Tastatur erklärt Tastenkombinationen",
+          "status": "passed",
+          "title": "erklärt Tastenkombinationen",
+          "duration": 0.3657129999999995,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "deutsche Tastatur"
+          ],
+          "fullName": "deutsche Tastatur hat gleich lange Reihen und jede Taste nur einmal",
+          "status": "passed",
+          "title": "hat gleich lange Reihen und jede Taste nur einmal",
+          "duration": 0.27344300000001454,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Tippen"
+          ],
+          "fullName": "Tippen nimmt bei den Kleinen falsche Tasten nicht an",
+          "status": "passed",
+          "title": "nimmt bei den Kleinen falsche Tasten nicht an",
+          "duration": 0.4959599999999966,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Tippen"
+          ],
+          "fullName": "Tippen meldet, wenn das Wort fertig ist",
+          "status": "passed",
+          "title": "meldet, wenn das Wort fertig ist",
+          "duration": 0.4624689999999987,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Tippen"
+          ],
+          "fullName": "Tippen lässt Fehler stehen, bis man sie löscht",
+          "status": "passed",
+          "title": "lässt Fehler stehen, bis man sie löscht",
+          "duration": 0.5339869999999962,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Tippen"
+          ],
+          "fullName": "Tippen nimmt höchstens drei falsche Zeichen am Stück",
+          "status": "passed",
+          "title": "nimmt höchstens drei falsche Zeichen am Stück",
+          "duration": 0.3239200000000153,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Tippen"
+          ],
+          "fullName": "Tippen achtet auf groß und klein, wenn es soll",
+          "status": "passed",
+          "title": "achtet auf groß und klein, wenn es soll",
+          "duration": 0.15301099999999224,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Tippen"
+          ],
+          "fullName": "Tippen übergeht Umschalt, tote Tasten und Pfeile",
+          "status": "passed",
+          "title": "übergeht Umschalt, tote Tasten und Pfeile",
+          "duration": 0.16175499999999943,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Tippen"
+          ],
+          "fullName": "Tippen rechnet Anschläge pro Minute",
+          "status": "passed",
+          "title": "rechnet Anschläge pro Minute",
+          "duration": 0.1662809999999979,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Labyrinth"
+          ],
+          "fullName": "Labyrinth erreicht jede Zelle",
+          "status": "passed",
+          "title": "erreicht jede Zelle",
+          "duration": 5.22273100000001,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Labyrinth"
+          ],
+          "fullName": "Labyrinth ist ein echtes Labyrinth: genau ein Weg zwischen zwei Zellen",
+          "status": "passed",
+          "title": "ist ein echtes Labyrinth: genau ein Weg zwischen zwei Zellen",
+          "duration": 0.2368680000000154,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Labyrinth"
+          ],
+          "fullName": "Labyrinth lässt niemanden durch Wände oder aus dem Feld",
+          "status": "passed",
+          "title": "lässt niemanden durch Wände oder aus dem Feld",
+          "duration": 0.312342000000001,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Labyrinth"
+          ],
+          "fullName": "Labyrinth legt das Ziel ans weiteste Ende",
+          "status": "passed",
+          "title": "legt das Ziel ans weiteste Ende",
+          "duration": 0.9438459999999793,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202240904,
+      "endTime": 1796202240917.9438,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/tastatur/tastatur.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Techy Arcade"
+          ],
+          "fullName": "Techy Arcade limita piezas a la rejilla y mantiene el tablero",
+          "status": "passed",
+          "title": "limita piezas a la rejilla y mantiene el tablero",
+          "duration": 2.416041000000007,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Techy Arcade"
+          ],
+          "fullName": "Techy Arcade elimina filas completas",
+          "status": "passed",
+          "title": "elimina filas completas",
+          "duration": 0.3143749999999841,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Techy Arcade"
+          ],
+          "fullName": "Techy Arcade no permite invertir el movimiento de la serpiente",
+          "status": "passed",
+          "title": "no permite invertir el movimiento de la serpiente",
+          "duration": 0.9417640000000063,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Techy Arcade"
+          ],
+          "fullName": "Techy Arcade suma puntos y aumenta la longitud al comer",
+          "status": "passed",
+          "title": "suma puntos y aumenta la longitud al comer",
+          "duration": 0.3341250000000002,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Techy Arcade"
+          ],
+          "fullName": "Techy Arcade termina al tocar el borde en 0,3 sin aparecer al otro lado",
+          "status": "passed",
+          "title": "termina al tocar el borde en 0,3 sin aparecer al otro lado",
+          "duration": 1.0621650000000216,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Techy Arcade"
+          ],
+          "fullName": "Techy Arcade termina al tocar el borde en 9,3 sin aparecer al otro lado",
+          "status": "passed",
+          "title": "termina al tocar el borde en 9,3 sin aparecer al otro lado",
+          "duration": 0.34647300000000314,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Techy Arcade"
+          ],
+          "fullName": "Techy Arcade termina al tocar el borde en 4,0 sin aparecer al otro lado",
+          "status": "passed",
+          "title": "termina al tocar el borde en 4,0 sin aparecer al otro lado",
+          "duration": 0.18945599999997853,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Techy Arcade"
+          ],
+          "fullName": "Techy Arcade termina al tocar el borde en 4,7 sin aparecer al otro lado",
+          "status": "passed",
+          "title": "termina al tocar el borde en 4,7 sin aparecer al otro lado",
+          "duration": 0.2083650000000148,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Techy Arcade"
+          ],
+          "fullName": "Techy Arcade termina al tocar el cuerpo y permite entrar en la casilla que deja libre la cola",
+          "status": "passed",
+          "title": "termina al tocar el cuerpo y permite entrar en la casilla que deja libre la cola",
+          "duration": 0.2933529999999962,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Techy Arcade"
+          ],
+          "fullName": "Techy Arcade ignora direcciones diagonales o vacías",
+          "status": "passed",
+          "title": "ignora direcciones diagonales o vacías",
+          "duration": 0.3584509999999739,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202241007,
+      "endTime": 1796202241013.3584,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/techy/arcade.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Memoria de flechas"
+          ],
+          "fullName": "Memoria de flechas does not accept inputs or reward points while showing a sequence",
+          "status": "passed",
+          "title": "does not accept inputs or reward points while showing a sequence",
+          "duration": 5.746213999999952,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Memoria de flechas"
+          ],
+          "fullName": "Memoria de flechas grows the same sequence by one direction after each completed round",
+          "status": "passed",
+          "title": "grows the same sequence by one direction after each completed round",
+          "duration": 21.455399999999997,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Memoria de flechas"
+          ],
+          "fullName": "Memoria de flechas replays after a mistake, awards only full sequences, and ends at three errors",
+          "status": "passed",
+          "title": "replays after a mistake, awards only full sequences, and ends at three errors",
+          "duration": 0.39881299999996145,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Memoria de flechas"
+          ],
+          "fullName": "Memoria de flechas cannot collect points by only making mistakes",
+          "status": "passed",
+          "title": "cannot collect points by only making mistakes",
+          "duration": 0.1915000000000191,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202240624,
+      "endTime": 1796202240652.1914,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/techy/arrow-pattern-model.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Dulces de colores"
+          ],
+          "fullName": "Dulces de colores genera tableros jugables y resuelve combinaciones",
+          "status": "passed",
+          "title": "genera tableros jugables y resuelve combinaciones",
+          "duration": 48.51730799999996,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Dulces de colores"
+          ],
+          "fullName": "Dulces de colores no conecta los extremos de dos filas",
+          "status": "passed",
+          "title": "no conecta los extremos de dos filas",
+          "duration": 1.7967649999999935,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202240028,
+      "endTime": 1796202240078.7969,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/techy/match.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Observación: diferencias, similitud y tamaño"
+          ],
+          "fullName": "Observación: diferencias, similitud y tamaño cada par de escenas contiene exactamente las cuatro diferencias declaradas",
+          "status": "passed",
+          "title": "cada par de escenas contiene exactamente las cuatro diferencias declaradas",
+          "duration": 104.08573099999995,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Observación: diferencias, similitud y tamaño"
+          ],
+          "fullName": "Observación: diferencias, similitud y tamaño las zonas se mantienen dentro del dibujo y no se superponen",
+          "status": "passed",
+          "title": "las zonas se mantienen dentro del dibujo y no se superponen",
+          "duration": 1.3724429999999757,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Observación: diferencias, similitud y tamaño"
+          ],
+          "fullName": "Observación: diferencias, similitud y tamaño igualdad requiere coincidir en forma, orientación y estampado, con respuesta única",
+          "status": "passed",
+          "title": "igualdad requiere coincidir en forma, orientación y estampado, con respuesta única",
+          "duration": 55.74999300000002,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Observación: diferencias, similitud y tamaño"
+          ],
+          "fullName": "Observación: diferencias, similitud y tamaño compara cuatro tamaños reales separados, sin empates y con máximo y mínimo únicos",
+          "status": "passed",
+          "title": "compara cuatro tamaños reales separados, sin empates y con máximo y mínimo únicos",
+          "duration": 39.453346999999894,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "six observation tiers"
+          ],
+          "fullName": "six observation tiers offers six different size challenges and unique matches at every level",
+          "status": "passed",
+          "title": "offers six different size challenges and unique matches at every level",
+          "duration": 6.584320000000048,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "six observation tiers"
+          ],
+          "fullName": "six observation tiers each tier changes exactly its announced difference count",
+          "status": "passed",
+          "title": "each tier changes exactly its announced difference count",
+          "duration": 0.8847670000000107,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202240128,
+      "endTime": 1796202240336.8848,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/techy/observationModel.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "páginas y ventanas: coordenadas de arrastre"
+          ],
+          "fullName": "páginas y ventanas: coordenadas de arrastre normaliza por el espacio disponible y mantiene la ventana dentro del área",
+          "status": "passed",
+          "title": "normaliza por el espacio disponible y mantiene la ventana dentro del área",
+          "duration": 2.616443000000004,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "páginas y ventanas: coordenadas de arrastre"
+          ],
+          "fullName": "páginas y ventanas: coordenadas de arrastre conserva ejes inmóviles y evita divisiones por cero",
+          "status": "passed",
+          "title": "conserva ejes inmóviles y evita divisiones por cero",
+          "duration": 0.5793649999999957,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "páginas y ventanas: coordenadas de arrastre"
+          ],
+          "fullName": "páginas y ventanas: coordenadas de arrastre el mapa avanza a la derecha al arrastrar su contenido a la izquierda",
+          "status": "passed",
+          "title": "el mapa avanza a la derecha al arrastrar su contenido a la izquierda",
+          "duration": 0.19784899999999084,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "páginas y ventanas: coordenadas de arrastre"
+          ],
+          "fullName": "páginas y ventanas: coordenadas de arrastre no acepta estar cerca en un solo eje",
+          "status": "passed",
+          "title": "no acepta estar cerca en un solo eje",
+          "duration": 0.30214700000001926,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "páginas y ventanas: coordenadas de arrastre"
+          ],
+          "fullName": "páginas y ventanas: coordenadas de arrastre solo coloca páginas válidas, en su espacio y una sola vez",
+          "status": "passed",
+          "title": "solo coloca páginas válidas, en su espacio y una sola vez",
+          "duration": 1.233854000000008,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202241207,
+      "endTime": 1796202241212.234,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/techy/pageDrag.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "pet animal sounds"
+          ],
+          "fullName": "pet animal sounds does not initialize audio while muted or at zero volume",
+          "status": "passed",
+          "title": "does not initialize audio while muted or at zero volume",
+          "duration": 18.012958999999967,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "pet animal sounds"
+          ],
+          "fullName": "pet animal sounds synthesizes a short meow and disconnects every node when stopped",
+          "status": "passed",
+          "title": "synthesizes a short meow and disconnects every node when stopped",
+          "duration": 7.709550000000036,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "pet animal sounds"
+          ],
+          "fullName": "pet animal sounds cancels the previous animal call before starting another",
+          "status": "passed",
+          "title": "cancels the previous animal call before starting another",
+          "duration": 20.98243599999995,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "pet animal sounds"
+          ],
+          "fullName": "pet animal sounds uses a low pulsed purr for stroking the cat",
+          "status": "passed",
+          "title": "uses a low pulsed purr for stroking the cat",
+          "duration": 2.600069000000019,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "pet animal sounds"
+          ],
+          "fullName": "pet animal sounds releases sources automatically at the end of a call",
+          "status": "passed",
+          "title": "releases sources automatically at the end of a call",
+          "duration": 3.0554370000000404,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "pet animal sounds"
+          ],
+          "fullName": "pet animal sounds also stops an existing call when the next request is muted",
+          "status": "passed",
+          "title": "also stops an existing call when the next request is muted",
+          "duration": 2.658256999999992,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "pet animal sounds"
+          ],
+          "fullName": "pet animal sounds does not throw without Web Audio support",
+          "status": "passed",
+          "title": "does not throw without Web Audio support",
+          "duration": 4.7731130000000235,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "pet animal sounds"
+          ],
+          "fullName": "pet animal sounds plays and releases capybara without using human speech",
+          "status": "passed",
+          "title": "plays and releases capybara without using human speech",
+          "duration": 3.8459609999999884,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "pet animal sounds"
+          ],
+          "fullName": "pet animal sounds plays and releases snake without using human speech",
+          "status": "passed",
+          "title": "plays and releases snake without using human speech",
+          "duration": 3.713991999999962,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "pet animal sounds"
+          ],
+          "fullName": "pet animal sounds plays and releases rooster without using human speech",
+          "status": "passed",
+          "title": "plays and releases rooster without using human speech",
+          "duration": 5.251285999999993,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "pet animal sounds"
+          ],
+          "fullName": "pet animal sounds uses a soft breath for the snake instead of a tonal voice",
+          "status": "passed",
+          "title": "uses a soft breath for the snake instead of a tonal voice",
+          "duration": 6.084413999999981,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202239931,
+      "endTime": 1796202240010.0845,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/techy/pet-sounds.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Dino a la carrera"
+          ],
+          "fullName": "Dino a la carrera starts with no points and cannot reward a run without an obstacle or a jump",
+          "status": "passed",
+          "title": "starts with no points and cannot reward a run without an obstacle or a jump",
+          "duration": 2.6987390000000175,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Dino a la carrera"
+          ],
+          "fullName": "Dino a la carrera accepts one grounded jump, rejects repeated airborne jumps and lands gently",
+          "status": "passed",
+          "title": "accepts one grounded jump, rejects repeated airborne jumps and lands gently",
+          "duration": 0.48977000000002135,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Dino a la carrera"
+          ],
+          "fullName": "Dino a la carrera clears an obstacle by jumping and scores it once",
+          "status": "passed",
+          "title": "clears an obstacle by jumping and scores it once",
+          "duration": 1.087492999999995,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Dino a la carrera"
+          ],
+          "fullName": "Dino a la carrera detects a stump collision and freezes a finished run",
+          "status": "passed",
+          "title": "detects a stump collision and freezes a finished run",
+          "duration": 0.3137839999999983,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Dino a la carrera"
+          ],
+          "fullName": "Dino a la carrera keeps generated obstacles beatable even after reaching the maximum speed",
+          "status": "passed",
+          "title": "keeps generated obstacles beatable even after reaching the maximum speed",
+          "duration": 8.395695999999987,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Dino a la carrera"
+          ],
+          "fullName": "Dino a la carrera is deterministic and ignores invalid or negative elapsed times",
+          "status": "passed",
+          "title": "is deterministic and ignores invalid or negative elapsed times",
+          "duration": 1.3311820000000125,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202241131,
+      "endTime": 1796202241150.3313,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/techy/runner-model.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Typing: ejercicios en español"
+          ],
+          "fullName": "Typing: ejercicios en español ofrece letras, palabras, frases y ocho pasos mixtos en los seis niveles",
+          "status": "passed",
+          "title": "ofrece letras, palabras, frases y ocho pasos mixtos en los seis niveles",
+          "duration": 7.46314799999999,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Typing: ejercicios en español"
+          ],
+          "fullName": "Typing: ejercicios en español incluye ñ, mayúsculas, vocales con tilde, diéresis y puntuación española",
+          "status": "passed",
+          "title": "incluye ñ, mayúsculas, vocales con tilde, diéresis y puntuación española",
+          "duration": 0.5570419999999956,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Typing: ejercicios en español"
+          ],
+          "fullName": "Typing: ejercicios en español cada sesión recibe su lista propia",
+          "status": "passed",
+          "title": "cada sesión recibe su lista propia",
+          "duration": 3.493549999999999,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Typing: errores de inserción y texto compuesto"
+          ],
+          "fullName": "Typing: errores de inserción y texto compuesto no cuenta una letra correcta ni su variante Unicode compuesta como error",
+          "status": "passed",
+          "title": "no cuenta una letra correcta ni su variante Unicode compuesta como error",
+          "duration": 0.3396730000000048,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Typing: errores de inserción y texto compuesto"
+          ],
+          "fullName": "Typing: errores de inserción y texto compuesto cuenta las letras nuevas equivocadas, incluyendo mayúsculas y signos",
+          "status": "passed",
+          "title": "cuenta las letras nuevas equivocadas, incluyendo mayúsculas y signos",
+          "duration": 0.23690799999999967,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Typing: errores de inserción y texto compuesto"
+          ],
+          "fullName": "Typing: errores de inserción y texto compuesto borrar al final o en medio no suma errores; corregir tampoco vuelve a penalizar",
+          "status": "passed",
+          "title": "borrar al final o en medio no suma errores; corregir tampoco vuelve a penalizar",
+          "duration": 0.1864219999999932,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Typing: errores de inserción y texto compuesto"
+          ],
+          "fullName": "Typing: errores de inserción y texto compuesto las estrellas premian la precisión y no cambian por tardar más",
+          "status": "passed",
+          "title": "las estrellas premian la precisión y no cambian por tardar más",
+          "duration": 0.8362940000000094,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Typing: desbloqueos por ejercicio"
+          ],
+          "fullName": "Typing: desbloqueos por ejercicio requiere una estrella en el nivel anterior y conserva acceso a niveles ya logrados",
+          "status": "passed",
+          "title": "requiere una estrella en el nivel anterior y conserva acceso a niveles ya logrados",
+          "duration": 0.3411649999999895,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202241365,
+      "endTime": 1796202241379.341,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/typing/model.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "persistent classroom garden"
+          ],
+          "fullName": "persistent classroom garden sanitizes hostile or old data to four safe pots without arbitrary strings",
+          "status": "passed",
+          "title": "sanitizes hostile or old data to four safe pots without arbitrary strings",
+          "duration": 2.173675000000003,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "persistent classroom garden"
+          ],
+          "fullName": "persistent classroom garden needs moisture, lets roots germinate without sunlight, then requires light for leaves",
+          "status": "passed",
+          "title": "needs moisture, lets roots germinate without sunlight, then requires light for leaves",
+          "duration": 1.2930029999999988,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "persistent classroom garden"
+          ],
+          "fullName": "persistent classroom garden does not overwrite occupied plots and isolates care to the selected pot",
+          "status": "passed",
+          "title": "does not overwrite occupied plots and isolates care to the selected pot",
+          "duration": 0.4084880000000055,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "six natural science levels"
+          ],
+          "fullName": "six natural science levels germinacion has six distinct answerable sets",
+          "status": "passed",
+          "title": "germinacion has six distinct answerable sets",
+          "duration": 4.749216000000018,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "six natural science levels"
+          ],
+          "fullName": "six natural science levels huesos has six distinct answerable sets",
+          "status": "passed",
+          "title": "huesos has six distinct answerable sets",
+          "duration": 8.395566000000002,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "six natural science levels"
+          ],
+          "fullName": "six natural science levels alimentacion has six distinct answerable sets",
+          "status": "passed",
+          "title": "alimentacion has six distinct answerable sets",
+          "duration": 4.118603000000007,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "six natural science levels"
+          ],
+          "fullName": "six natural science levels fenomenos has six distinct answerable sets",
+          "status": "passed",
+          "title": "fenomenos has six distinct answerable sets",
+          "duration": 5.891061999999977,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "six natural science levels"
+          ],
+          "fullName": "six natural science levels agua has six distinct answerable sets",
+          "status": "passed",
+          "title": "agua has six distinct answerable sets",
+          "duration": 1.4421489999999721,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "six natural science levels"
+          ],
+          "fullName": "six natural science levels keeps a stable answer when alternatives rotate between attempts",
+          "status": "passed",
+          "title": "keeps a stable answer when alternatives rotate between attempts",
+          "duration": 0.3669750000000249,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "six natural science levels"
+          ],
+          "fullName": "six natural science levels does not confuse legs, shells or food sources with having a backbone",
+          "status": "passed",
+          "title": "does not confuse legs, shells or food sources with having a backbone",
+          "duration": 0.3265429999999583,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202240764,
+      "endTime": 1796202240794.3267,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/naturales/model.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "estudio de historias: guardado y límites"
+          ],
+          "fullName": "estudio de historias: guardado y límites conserva los programas separados de bandera y tocar, textos y personajes",
+          "status": "passed",
+          "title": "conserva los programas separados de bandera y tocar, textos y personajes",
+          "duration": 3.7052889999999934,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "estudio de historias: guardado y límites"
+          ],
+          "fullName": "estudio de historias: guardado y límites limita personajes, tamaño de datos y valores sin introducir acciones desconocidas",
+          "status": "passed",
+          "title": "limita personajes, tamaño de datos y valores sin introducir acciones desconocidas",
+          "duration": 2.3194839999999886,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "estudio de historias: guardado y límites"
+          ],
+          "fullName": "estudio de historias: guardado y límites rechaza esquemas desconocidos y conserva un proyecto vacío válido",
+          "status": "passed",
+          "title": "rechaza esquemas desconocidos y conserva un proyecto vacío válido",
+          "duration": 0.45507700000001705,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "estudio: pasos, repeticiones y actores independientes"
+          ],
+          "fullName": "estudio: pasos, repeticiones y actores independientes repite todo el grupo en orden con el bloque y vuelta originales",
+          "status": "passed",
+          "title": "repite todo el grupo en orden con el bloque y vuelta originales",
+          "duration": 0.40043499999998744,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "estudio: pasos, repeticiones y actores independientes"
+          ],
+          "fullName": "estudio: pasos, repeticiones y actores independientes impide expansión excesiva y repeticiones malformadas",
+          "status": "passed",
+          "title": "impide expansión excesiva y repeticiones malformadas",
+          "duration": 0.377931000000018,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "estudio: pasos, repeticiones y actores independientes"
+          ],
+          "fullName": "estudio: pasos, repeticiones y actores independientes cada evento de cada actor comienza en su posición propia sin mutar el proyecto",
+          "status": "passed",
+          "title": "cada evento de cada actor comienza en su posición propia sin mutar el proyecto",
+          "duration": 0.42071599999999876,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "estudio: pasos, repeticiones y actores independientes"
+          ],
+          "fullName": "estudio: pasos, repeticiones y actores independientes mantiene el personaje en escena y permite ocultar, mostrar y cambiar tamaño",
+          "status": "passed",
+          "title": "mantiene el personaje en escena y permite ocultar, mostrar y cambiar tamaño",
+          "duration": 0.28669300000001385,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "estudio: pasos, repeticiones y actores independientes"
+          ],
+          "fullName": "estudio: pasos, repeticiones y actores independientes mueve bloques sin duplicarlos y conserva el orden original al soltar sobre sí mismos",
+          "status": "passed",
+          "title": "mueve bloques sin duplicarlos y conserva el orden original al soltar sobre sí mismos",
+          "duration": 0.5501309999999933,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796202241252,
+      "endTime": 1796202241261.55,
+      "status": "passed",
+      "message": "",
+      "name": "src/apps/programacion/studio/model.test.ts"
+    }
+  ]
+}
