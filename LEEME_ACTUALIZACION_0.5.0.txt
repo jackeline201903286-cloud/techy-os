@@ -1,0 +1,124 @@
+TECHY OS 0.5.0 — ACTUALIZAR EN WINDOWS
+
+Esta actualización es acumulativa para Techy OS 0.2.3, 0.2.4, 0.3.0 y 0.4.0.
+Puedes aplicarla directamente; no necesitas instalar versiones intermedias.
+Usa el paquete de actualización o el completo, sin instalar ambos.
+
+1. GUARDA UNA COPIA
+
+En tu versión actual abre:
+Ajustes → Para adultos → Exportar todos los perfiles.
+
+Conserva el archivo exportado y una copia de la carpeta TechyOS. La copia de
+perfiles es la que permite recuperar avances, compras y creaciones si cambias
+de navegador, equipo o dirección. Copiar la carpeta del proyecto por sí solo
+no copia los datos que guarda el navegador.
+
+2. DETÉN LA VERSIÓN ACTUAL
+
+En la terminal donde está ejecutándose Vite, presiona Ctrl + C.
+
+3. COPIA LOS ARCHIVOS
+
+Extrae Techy_OS_0.5.0_actualizacion.zip y copia su CONTENIDO en tu carpeta
+actual, por ejemplo:
+
+C:\Users\GAMER\Desktop\TechyOS
+
+Acepta reemplazar archivos. package.json, src y public deben quedar
+directamente dentro de TechyOS, sin una segunda carpeta TechyOS en medio.
+
+El ZIP completo permite empezar en una carpeta nueva. Si eliges esa opción,
+conserva la carpeta anterior y sigue los mismos pasos para iniciar.
+
+4. INICIA EL PROYECTO
+
+Abre PowerShell dentro de TechyOS. Si necesitas llegar desde otra carpeta:
+
+cd C:\Users\GAMER\Desktop\TechyOS
+
+Después ejecuta, una orden a la vez:
+
+npm.cmd ci
+npm.cmd run dev
+
+Utiliza npm.cmd: evita el error de ejecución de npm.ps1 y no requiere cambiar
+la política de PowerShell. Mantén abierta la terminal mientras uses Techy OS.
+
+5. ABRE LA MISMA DIRECCIÓN
+
+Normalmente es:
+http://localhost:5173/
+
+Recarga con Ctrl + F5. En Ajustes → Acerca de y créditos comprueba 0.5.0.
+Si Vite ofrece otro puerto, revisa que la sesión anterior esté detenida.
+
+IMPORTANTE PARA CONSERVAR LOS PERFILES
+
+- No borres localStorage ni los datos del sitio.
+- Usa el mismo navegador, protocolo, host y puerto.
+- localhost:5173, 127.0.0.1:5173 y localhost:5174 tienen datos separados.
+- Si no aparecen tus perfiles, comprueba primero la dirección y el navegador.
+- Para cambiar de equipo, navegador u origen, utiliza Cargar progreso en la
+  pantalla de entrada o Ajustes → Para adultos → Importar copia.
+- Los perfiles anteriores conservan sus avances y su método de entrada.
+- La nueva cuenta de práctica necesita localhost o HTTPS para comprobar la
+  contraseña. La contraseña elegida es solo para Techy.
+
+QUÉ ENCONTRARÁS
+
+- Siete carpetas: Español, Matemática, Arte y Música, Lógica y programación,
+  Ciencias naturales, Ciencias sociales y Computación.
+- Cinco accesos directos: Internet, Buscar, Descargas, Archivos y Subir archivo.
+- Carpetas e iconos organizables desde el inicio: mantener presionado y
+  arrastrar, o usar Alt + flecha. El orden se guarda.
+- Al crear un perfil se practican usuario y contraseña. La bienvenida abre
+  una práctica de maximizar, restaurar, minimizar y cerrar ventanas antes
+  de empezar Mouse. Linterna detecta también la Luna.
+- Las rutas puntuadas tienen seis niveles. Cada error resta una estrella:
+  0 errores = 3 estrellas; 1 = 2; 2 = 1; 3 o más = 0.
+  Una estrella permite avanzar. Con cero no hay Bytes ni nuevo desbloqueo;
+  el récord anterior se conserva. Los talleres libres y Arcade no siguen
+  la estructura de seis niveles puntuados.
+- Buscar e Internet incluyen un diccionario de 19 animales con dibujos SVG,
+  fichas cortas, filtros, lectura opcional y descarga de fichas a los archivos
+  de Techy para practicar su posterior subida.
+- Nuevas Ciencias: germinación, jardín guardado, animales, alimentación,
+  fenómenos, agua, comunidad, lecturas, mapas y convivencia.
+- Typing: letras, palabras, frases y reto mixto, con seis niveles cada uno
+  y lecciones opcionales. Incluye ñ, mayúsculas, minúsculas y tildes.
+- Rompecabezas de 4 a 20 piezas, caritas con accesorios y máquina de pedidos.
+  Las fichas de la máquina son de práctica y no gastan tus Bytes.
+- Cinco mascotas principales: Michi, Cachorro, Capibara, Serpiente y Gallo.
+  Comida por raciones, accesorios visibles y sonidos sintéticos de animales.
+  Las mascotas compradas anteriormente siguen disponibles.
+- Arcade incluye Dino a la carrera, con saltos y dibujos comprables, y Memoria
+  de flechas, con secuencias crecientes. Serpiente termina al tocar el borde
+  o su cuerpo. Los dibujos del corredor usan Bytes; sus puntos se guardan
+  al completar una participación válida.
+
+VOCES Y REVISIÓN EN TU EQUIPO
+
+La voz de instrucciones utiliza únicamente voces españolas disponibles en
+el sistema y el navegador; su naturalidad depende del equipo. Si no hay voz
+española, las instrucciones siguen en pantalla. En Ajustes → Sonido y voz
+puedes elegir la voz y sus preferencias. public/voice/README.md explica cómo
+incorporar grabaciones propias. Las mascotas usan sonidos de animal, sin
+voz humana.
+
+Comprueba ventanas, arrastre, teclado, voces y sonido en el navegador que
+usarán los alumnos. docs/VALIDACION_0.5.0.md documenta las pruebas y sus
+límites. README.md detalla los desbloqueos, el guardado y el desarrollo.
+
+Esta entrega no publica el proyecto ni sube archivos a GitHub. Al preparar
+una publicación, conserva los créditos y las licencias y deja fuera las
+copias personales de perfiles y las dependencias instaladas.
+
+CRÉDITOS
+
+Basado en Computerfuchs, © 2026 Philipp Weber, licencia MIT.
+Conserva LICENSE, README.original.md y THIRD_PARTY_NOTICES.md.
+Proyecto original: https://github.com/TechnikWeber/Computerfuchs
+
+Los demás créditos, referencias y condiciones de los recursos se mantienen
+en README.md y THIRD_PARTY_NOTICES.md.

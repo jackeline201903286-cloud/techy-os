@@ -1,0 +1,36 @@
+TECHY OS 0.2.4 — ACTUALIZAR PASO A PASO
+
+1. Abre la versión que ya tienes y guarda una copia de los perfiles en Ajustes → Para adultos → Exportar todos los perfiles.
+2. En la terminal donde corre Techy OS, presiona Ctrl + C.
+3. Extrae el ZIP de actualización. Copia su contenido dentro de:
+   C:\Users\GAMER\Desktop\TechyOS
+   Acepta reemplazar los archivos. No copies una carpeta extra alrededor de src/public.
+4. En PowerShell, dentro de TechyOS, ejecuta:
+
+   npm.cmd ci
+   npm.cmd run dev
+
+5. Abre la misma dirección de antes, normalmente http://localhost:5173/.
+6. Recarga la pestaña con Ctrl + F5 si seguía abierta.
+
+VERIFICA ESTO
+- En Ajustes aparece la versión 0.2.4.
+- En el escritorio aparecen Matemática y Lógica de programación.
+- En Mouse → Más retos de mouse está Mis páginas y ventanas.
+- Entra con tu perfil habitual: Bytes, compras y mascota deben seguir allí.
+
+No borres los datos del navegador. El guardado depende del mismo navegador,
+equipo y dirección (incluido el puerto). No hace falta cambiar la política
+PowerShell: los comandos usan npm.cmd.
+
+La actualización se aplica sobre 0.2.3. El ZIP completo sirve para una carpeta
+nueva; no necesitas instalar ambos paquetes. Para una versión más antigua,
+usa el proyecto completo conservando tu copia del perfil.
+
+NUEVO: seis juegos de Matemática, doce mapas guiados de programación,
+un taller libre y cuatro prácticas de páginas/ventanas. Techy e iconos SVG.
+El taller se reinicia al salir; los resultados de los retos sí se guardan.
+
+Pruebas unitarias y de componentes aprobadas; queda pendiente revisar el
+aspecto y los arrastres en tu Chrome/Edge real. Los recorridos de navegador
+incluidos no se pudieron ejecutar en el entorno de preparación.

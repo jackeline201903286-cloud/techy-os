@@ -1,0 +1,51 @@
+TECHY OS 0.4.0 — CÓMO ACTUALIZAR EN WINDOWS
+
+ANTES DE EMPEZAR
+1. En Techy OS, abre Ajustes → Para adultos → Exportar todos los perfiles.
+2. Guarda el archivo exportado y una copia de tu carpeta TechyOS.
+3. En la terminal donde corre el proyecto, presiona Ctrl + C.
+
+INSTALAR LA ACTUALIZACIÓN
+4. Extrae Techy_OS_0.4.0_actualizacion.zip.
+5. Copia el CONTENIDO del ZIP en tu carpeta actual, por ejemplo:
+   C:\Users\GAMER\Desktop\TechyOS
+6. Acepta reemplazar archivos. package.json, src y public deben quedar
+   directamente dentro de TechyOS, sin otra carpeta TechyOS en medio.
+7. Abre PowerShell en esa carpeta y ejecuta:
+
+   npm.cmd ci
+   npm.cmd run dev
+
+8. Abre la misma dirección de antes, normalmente http://localhost:5173/.
+   Si aparece otro puerto, comprueba que no siga ejecutándose Vite en otra
+   terminal. No borres los datos del navegador para resolverlo.
+9. Recarga con Ctrl + F5. En Ajustes → Acerca de y créditos comprueba 0.4.0.
+
+CONSERVAR LOS PERFILES
+- No borres localStorage ni los datos del sitio.
+- Usa el mismo navegador, protocolo, nombre de host y puerto.
+- localhost:5173, 127.0.0.1:5173 y localhost:5174 guardan datos separados.
+- Para cambiar de equipo, navegador o dirección, abre Ajustes → Para adultos
+  → Importar copia y selecciona tu exportación.
+- No necesitas cambiar la política de PowerShell: utiliza npm.cmd.
+
+QUÉ CAMBIA
+- Cinco carpetas: Español, Matemática, Arte y Música, Lógica y programación
+  y Computación.
+- La primera visita muestra la bienvenida y comienza con Mouse. Las carpetas
+  se abren con el avance; basta una estrella en el reto indicado.
+- Las carpetas pueden ordenarse al desbloquear arrastrar y soltar.
+- Typing incluye letras, palabras, frases y retos, con tres niveles y cuatro
+  lecciones opcionales.
+- Comida comprable por raciones (4, 6 o 10 Bytes); colores del rincón por
+  20 o 25 Bytes. Colores y accesorios se compran una sola vez.
+- Mascotas con accesorios visibles, reacciones y sonidos sintéticos de animal.
+- Se conservan avances, compras y creaciones anteriores.
+
+El ZIP completo es la alternativa para empezar en una carpeta nueva.
+No hace falta instalar los dos paquetes. El README contiene el detalle de
+los desbloqueos y las instrucciones de desarrollo. La revisión visual y
+el sonido deben comprobarse en el navegador del equipo de uso.
+
+Proyecto basado en Computerfuchs, de Philipp Weber, bajo licencia MIT.
+Conserva LICENSE, README.original.md y THIRD_PARTY_NOTICES.md.

@@ -1,0 +1,27 @@
+TECHY OS 0.5.1 - VERSION DE PRUEBA
+
+Actualizacion directa para 0.5.0. Si tienes una version anterior, usa el ZIP completo.
+1. Exporta los perfiles desde Ajustes > Para adultos y guarda una copia.
+2. Deten el servidor con Ctrl+C. Haz una copia de tu carpeta TechyOS.
+3. Extrae la actualizacion y copia el contenido a TechyOS, reemplazando los archivos.
+4. En PowerShell, ejecuta npm.cmd ci y despues npm.cmd run build.
+5. Si la compilacion termina correctamente, ejecuta npm.cmd run dev.
+6. Abre el mismo navegador, direccion y puerto (habitualmente localhost:5173). Recarga con Ctrl+F5.
+7. En Ajustes > Para adultos configura el codigo docente de recuperacion de cuatro digitos.
+   No se incluye un codigo docente predeterminado en el repositorio.
+   Es una barrera educativa local, no seguridad real de cuentas.
+8. Crea un perfil de prueba para revisar la introduccion sin modificar los perfiles anteriores.
+
+Cambios: registro con nombre y narracion opcional; leccion de mouse antes de ventanas;
+leccion de escritorio, usuario y contrasena al completar la ruta basica de Mouse;
+Recreacion separada de Logica; herramientas, hoja de calculo y nube simulada;
+actividades nuevas de logica, arte, ciencias; cuentos en Internet; cinco instrumentos.
+La hoja se guarda en el formato de practica Techy (no XLSX); la nube no conecta con Google.
+Premios: 10 Bytes por cada estrella nueva, hasta 30 al obtener las tres; repetir con
+una o mas estrellas cuando no se mejora el resultado da 4 Bytes. Saldos anteriores intactos.
+
+VALIDACION: 38 comprobaciones independientes de modelos, formulas, desbloqueos y premios;
+revision sintactica TypeScript. No se pudo instalar las dependencias en el entorno de desarrollo,
+por lo que la compilacion completa, suite Vitest y pruebas reales en navegador estan pendientes.
+Los cambios visuales y de voz deben comprobarse en el equipo antes de publicar.
+Computerfuchs, Philipp Weber: se conserva la licencia MIT y los creditos originales.
