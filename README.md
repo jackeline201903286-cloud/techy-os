@@ -1,4 +1,4 @@
-# Techy OS 0.5.0 — Aprende, crea y explora
+# Techy OS 0.5.1 — Aprende, crea y explora
 
 Techy OS es una computadora educativa en español para niñas y niños de **4 a 12 años y para quienes necesiten seguir practicando**. Combina habilidades digitales, lectura, matemática, ciencias y creación. Puede acompañar la clase, Moodle o H5P y ofrecer actividades de exploración autónoma después del trabajo principal.
 
@@ -124,6 +124,8 @@ La compilación queda en `dist/`. **Esta entrega no publica el sitio ni sube cam
 Las comprobaciones y sus límites están en [docs/VALIDACION_0.5.0.md](docs/VALIDACION_0.5.0.md). Las pruebas de DOM simulado y el renderizado de SVG comprueban lógica y dibujos; la disposición completa, el arrastre físico y el sonido deben revisarse en el navegador del equipo de uso. Hay notas de contenido y pruebas por área en `docs/`.
 
 ## Créditos y referencias
+
+**Jackeline Canel** — dirección del proyecto, diseño pedagógico, adaptación, ampliación y pruebas de Techy OS. Desarrollo con asistencia de inteligencia artificial de **ChatGPT (OpenAI)**. Véase [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
 **Computerfuchs**, © 2026 **Philipp Weber**, licencia MIT. [Proyecto original](https://github.com/TechnikWeber/Computerfuchs).
 

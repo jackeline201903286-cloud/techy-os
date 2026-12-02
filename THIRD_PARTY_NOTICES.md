@@ -4,6 +4,8 @@ The original Computerfuchs project bundles the third-party assets listed below.
 Its original code is © 2026 Philipp Weber under the MIT License (see `LICENSE`).
 This adaptation retains those notices and adds the Techy learning activities.
 
+Techy OS adaptation: Jackeline Canel (project direction, educational design, adaptation and development), with AI development assistance from ChatGPT (OpenAI). See CONTRIBUTORS.md. The original copyright notice and third-party licenses remain unchanged.
+
 ## Fluent Emoji (images in `public/emoji/`)
 
 The colourful pictures are a curated subset of the *Color* style of
