@@ -1,0 +1,12 @@
+.shop-category-note { padding: 8px 20px; margin: 0; color: #536481; font-weight: 700; }
+.shop-pantry-count { background: #edf6f1; border-radius: 10px; padding: 6px 8px; color: #386454 !important; }
+.shop .shop-portion-explainer { font-size: 1rem; color: #536481; }
+.shop-tabs { flex-wrap: wrap; max-height: 132px; overflow-y: auto; }
+.shop-tab { min-height: 44px; padding: 7px 12px; }
+.shop-card-foot .btn[aria-disabled="true"] { background: #f0f1f6; color: #536481; }
+@media (max-height: 570px) {
+  .shop-head { padding-top: 8px; }
+  .shop-title p { display: none; }
+  .shop-tabs { max-height: 100px; }
+  .shop-category-note { padding-top: 2px; padding-bottom: 2px; font-size: .9rem; }
+}

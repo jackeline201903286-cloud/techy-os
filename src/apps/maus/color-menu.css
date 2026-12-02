@@ -1,0 +1,11 @@
+/* An expanded palette uses two columns when its anchor is near a screen edge. */
+.paint-menu { box-sizing: border-box; }
+.paint-menu.popup-compact .paint-submenu { display: grid; grid-template-columns: repeat(2, minmax(105px, 1fr)); align-self: flex-start; }
+.paint-menu.popup-compact .paint-menu-row { flex-wrap: wrap; }
+.paint-menu.popup-compact .paint-menu-col { min-width: min(200px, calc(100vw - 48px)); }
+.paint-menu.popup-compact .paint-submenu { min-width: 230px; }
+.paint-menu .ctx-item { white-space: nowrap; }
+@media (max-width: 540px) {
+  .paint-menu .paint-menu-row { flex-direction: column; }
+  .paint-menu .paint-submenu { display: grid; grid-template-columns: repeat(2, minmax(105px, 1fr)); border-left: 0; border-top: 1px solid var(--line); padding: 6px 0 0; }
+}

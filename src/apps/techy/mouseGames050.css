@@ -1,0 +1,3 @@
+.techy-dragpiece[aria-pressed=true]{outline:3px solid #8a6bb7;outline-offset:3px;background:#f1eafa}
+button.techy-dropzone{font:inherit;color:inherit;cursor:pointer}
+.techy-dragpiece:focus-visible,.techy-dropzone:focus-visible,.techy-scrollgame:focus-visible{outline:3px solid #4b77a6;outline-offset:3px}
